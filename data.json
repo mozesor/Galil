@@ -7,7 +7,7 @@
     "currentRoundNumber": 6,
     "currentRoundName": "מחזור 5"
   },
-  "fetchedAt": "2026-11-29T17:01:25.597Z",
+  "fetchedAt": "2026-11-29T23:14:31.762Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -178,16 +178,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": 5
       }
@@ -459,14 +459,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -678,16 +678,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": 2
       }
@@ -778,14 +778,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -1078,16 +1078,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": 3
       }
@@ -1109,14 +1109,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -1446,7 +1446,7 @@
       "id": "6acc33539878872a963a07ba",
       "provider_id": -1,
       "date": "2026-11-29T15:00:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 5",
         "number": 5,
@@ -1459,18 +1459,18 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
-        "goals": -1
+        "goals": 4
       },
       "away": {
         "id": "68d612211b7b720e58adef07",
@@ -1478,18 +1478,18 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
-        "goals": -1
+        "goals": 2
       }
     },
     {
@@ -1528,16 +1528,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -1909,16 +1909,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -1978,14 +1978,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -2209,16 +2209,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -2278,14 +2278,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -2659,14 +2659,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -2778,16 +2778,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -2959,16 +2959,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -3128,14 +3128,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -3359,14 +3359,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -3578,16 +3578,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -3609,16 +3609,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -3878,14 +3878,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -4009,14 +4009,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -4328,16 +4328,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -4628,14 +4628,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -4678,14 +4678,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -4959,16 +4959,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -5078,16 +5078,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 10,
-            "against": 13,
-            "difference": -3
+            "for": 14,
+            "against": 15,
+            "difference": -1
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -5309,14 +5309,14 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 14,
-            "against": 2,
-            "difference": 12
+            "for": 16,
+            "against": 6,
+            "difference": 10
           },
           "points": 9
         },
@@ -5400,17 +5400,30 @@
       "rank": 5,
       "provider_id": 7709,
       "name": "ה.מטה אשר 3 \"צו פיוס\"",
-      "games": 3,
+      "games": 4,
       "wins": 3,
       "draws": 0,
-      "losses": 0,
-      "gf": 14,
-      "ga": 2,
-      "gd": 12,
+      "losses": 1,
+      "gf": 16,
+      "ga": 6,
+      "gd": 10,
       "points": 9
     },
     {
       "rank": 6,
+      "provider_id": 7471,
+      "name": "מכבי צור שלום ק. ביאליק 2",
+      "games": 4,
+      "wins": 3,
+      "draws": 0,
+      "losses": 1,
+      "gf": 14,
+      "ga": 15,
+      "gd": -1,
+      "points": 9
+    },
+    {
+      "rank": 7,
       "provider_id": 7700,
       "name": "מ.ס.קרית ים  2",
       "games": 4,
@@ -5423,7 +5436,7 @@
       "points": 7
     },
     {
-      "rank": 7,
+      "rank": 8,
       "provider_id": 6331,
       "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
       "games": 2,
@@ -5433,19 +5446,6 @@
       "gf": 8,
       "ga": 2,
       "gd": 6,
-      "points": 6
-    },
-    {
-      "rank": 8,
-      "provider_id": 7471,
-      "name": "מכבי צור שלום ק. ביאליק 2",
-      "games": 3,
-      "wins": 2,
-      "draws": 0,
-      "losses": 1,
-      "gf": 10,
-      "ga": 13,
-      "gd": -3,
       "points": 6
     },
     {
