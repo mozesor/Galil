@@ -7,7 +7,7 @@
     "currentRoundNumber": 7,
     "currentRoundName": "מחזור 6"
   },
-  "fetchedAt": "2026-12-01T06:17:51.656Z",
+  "fetchedAt": "2026-12-02T03:13:32.853Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -42,7 +42,7 @@
     {
       "number": 6,
       "name": "מחזור 6",
-      "gamesCount": 7
+      "gamesCount": 6
     },
     {
       "number": 7,
@@ -90,7 +90,7 @@
       "gamesCount": 7
     }
   ],
-  "gamesCount": 105,
+  "gamesCount": 104,
   "games": [
     {
       "id": "6acc33529878872a963a0782",
@@ -1493,206 +1493,6 @@
       }
     },
     {
-      "id": "6acc33539878872a963a07c7",
-      "provider_id": -1,
-      "date": "2026-12-02T16:00:00.000Z",
-      "is_finished": false,
-      "round": {
-        "name": "מחזור 6",
-        "number": 6,
-        "type": "regular"
-      },
-      "venue": null,
-      "home": {
-        "id": "68d612211b7b720e58adef3d",
-        "provider_id": 5718,
-        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 5,
-          "wins": 4,
-          "draws": 0,
-          "losses": 1,
-          "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
-          },
-          "points": 12
-        },
-        "goals": -1
-      },
-      "away": {
-        "id": "68d612211b7b720e58adee74",
-        "provider_id": 7471,
-        "name": "מכבי צור שלום ק. ביאליק 2",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 3,
-          "draws": 0,
-          "losses": 1,
-          "goals": {
-            "for": 14,
-            "against": 15,
-            "difference": -1
-          },
-          "points": 9
-        },
-        "goals": -1
-      }
-    },
-    {
-      "id": "6acc33539878872a963a07c1",
-      "provider_id": -1,
-      "date": "2026-12-04T22:00:00.000Z",
-      "is_finished": false,
-      "round": {
-        "name": "מחזור 6",
-        "number": 6,
-        "type": "regular"
-      },
-      "venue": null,
-      "home": {
-        "id": "68d612211b7b720e58adee89",
-        "provider_id": 8484,
-        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 4,
-          "draws": 0,
-          "losses": 0,
-          "goals": {
-            "for": 36,
-            "against": 7,
-            "difference": 29
-          },
-          "points": 12
-        },
-        "goals": -1
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeed7",
-        "provider_id": 2679,
-        "name": "הפ' גליל עליון",
-        "has_logo": true,
-        "stats": {
-          "games": 3,
-          "wins": 0,
-          "draws": 1,
-          "losses": 2,
-          "goals": {
-            "for": 4,
-            "against": 9,
-            "difference": -5
-          },
-          "points": 1
-        },
-        "goals": -1
-      }
-    },
-    {
-      "id": "6acc33539878872a963a07c2",
-      "provider_id": -1,
-      "date": "2026-12-04T22:00:00.000Z",
-      "is_finished": false,
-      "round": {
-        "name": "מחזור 6",
-        "number": 6,
-        "type": "regular"
-      },
-      "venue": null,
-      "home": {
-        "id": "6ab9c8e2068ef07a1cafbc3d",
-        "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
-        "has_logo": true,
-        "stats": {
-          "games": 3,
-          "wins": 3,
-          "draws": 0,
-          "losses": 0,
-          "goals": {
-            "for": 33,
-            "against": 2,
-            "difference": 31
-          },
-          "points": 9
-        },
-        "goals": -1
-      },
-      "away": {
-        "id": "6acc33529878872a963a0788",
-        "provider_id": 3696,
-        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 3,
-          "wins": 0,
-          "draws": 0,
-          "losses": 3,
-          "goals": {
-            "for": 2,
-            "against": 48,
-            "difference": -46
-          },
-          "points": 0
-        },
-        "goals": -1
-      }
-    },
-    {
-      "id": "6acc33539878872a963a07cc",
-      "provider_id": -1,
-      "date": "2026-12-04T22:00:00.000Z",
-      "is_finished": false,
-      "round": {
-        "name": "מחזור 6",
-        "number": 6,
-        "type": "regular"
-      },
-      "venue": null,
-      "home": {
-        "id": "68d612211b7b720e58adee75",
-        "provider_id": 8295,
-        "name": "הפועל עכו 2 \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 5,
-          "wins": 1,
-          "draws": 0,
-          "losses": 4,
-          "goals": {
-            "for": 8,
-            "against": 18,
-            "difference": -10
-          },
-          "points": 3
-        },
-        "goals": -1
-      },
-      "away": {
-        "id": "68e09e9f1b7b720e58c00962",
-        "provider_id": 3129,
-        "name": "מ.כ. צעירי עילוט",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 0,
-          "draws": 1,
-          "losses": 3,
-          "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
-          },
-          "points": 1
-        },
-        "goals": -1
-      }
-    },
-    {
       "id": "6acc33539878872a963a07c5",
       "provider_id": -1,
       "date": "2026-12-05T09:00:00.000Z",
@@ -1738,6 +1538,56 @@
             "difference": -2
           },
           "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6acc33539878872a963a07cc",
+      "provider_id": -1,
+      "date": "2026-12-06T14:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 6",
+        "number": 6,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 3,
+            "against": 9,
+            "difference": -6
+          },
+          "points": 1
         },
         "goals": -1
       }
@@ -1845,7 +1695,7 @@
     {
       "id": "6acc33529878872a963a079f",
       "provider_id": -1,
-      "date": "2026-12-07T22:00:00.000Z",
+      "date": "2026-12-08T10:00:00.000Z",
       "is_finished": false,
       "round": {
         "name": "מחזור 3",
@@ -1936,6 +1786,56 @@
             "for": 3,
             "against": 39,
             "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6acc33539878872a963a07c2",
+      "provider_id": -1,
+      "date": "2026-12-10T11:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 6",
+        "number": 6,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 3,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 33,
+            "against": 2,
+            "difference": 31
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 0,
+          "losses": 3,
+          "goals": {
+            "for": 2,
+            "against": 48,
+            "difference": -46
           },
           "points": 0
         },
@@ -2088,6 +1988,56 @@
             "difference": -19
           },
           "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6acc33539878872a963a07c1",
+      "provider_id": -1,
+      "date": "2026-12-16T17:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 6",
+        "number": 6,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 36,
+            "against": 7,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
         },
         "goals": -1
       }
