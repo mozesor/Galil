@@ -2,8 +2,8 @@
   "leagueInfo": {
     "id": "689c7b852c807e5273a17c5a",
     "name": "ליגת ילדים ג מפרץ",
-    "currentRoundName": "מחזור 5",
-    "currentRoundNumber": 6,
+    "currentRoundName": "מחזור 3",
+    "currentRoundNumber": 4,
     "season_id": null
   },
   "roundParam": "round",
@@ -37,7 +37,7 @@
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=5",
       "ok": true,
-      "games": 4
+      "games": 3
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=6",
