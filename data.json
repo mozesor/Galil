@@ -7,7 +7,7 @@
     "currentRoundNumber": 4,
     "currentRoundName": "מחזור 3"
   },
-  "fetchedAt": "2026-12-08T07:47:05.211Z",
+  "fetchedAt": "2026-12-08T19:54:03.229Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -125,7 +125,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -178,14 +178,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -328,16 +328,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": 2
       }
@@ -509,16 +509,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": 6
       },
@@ -656,7 +656,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -678,14 +678,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -1006,7 +1006,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -1078,14 +1078,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -1459,14 +1459,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -1494,9 +1494,9 @@
     },
     {
       "id": "6acc33529878872a963a079f",
-      "provider_id": -1,
+      "provider_id": 1178157,
       "date": "2026-12-08T13:00:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 3",
         "number": 3,
@@ -1509,18 +1509,18 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
-        "goals": -1
+        "goals": 0
       },
       "away": {
         "id": "68d612211b7b720e58adef9d",
@@ -1528,18 +1528,18 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
-        "goals": -1
+        "goals": 10
       }
     },
     {
@@ -1606,7 +1606,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -1638,56 +1638,6 @@
             "difference": -46
           },
           "points": 0
-        },
-        "goals": -1
-      }
-    },
-    {
-      "id": "6acc33529878872a963a077c",
-      "provider_id": -1,
-      "date": "2026-12-10T22:00:00.000Z",
-      "is_finished": false,
-      "round": {
-        "name": "מחזור 1",
-        "number": 1,
-        "type": "regular"
-      },
-      "venue": null,
-      "home": {
-        "id": "68d612211b7b720e58adeed1",
-        "provider_id": 7299,
-        "name": "מכבי עספיא 2",
-        "has_logo": true,
-        "stats": {
-          "games": 3,
-          "wins": 0,
-          "draws": 0,
-          "losses": 3,
-          "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
-          },
-          "points": 0
-        },
-        "goals": -1
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef07",
-        "provider_id": 7709,
-        "name": "ה.מטה אשר 3 \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 3,
-          "draws": 0,
-          "losses": 1,
-          "goals": {
-            "for": 16,
-            "against": 6,
-            "difference": 10
-          },
-          "points": 9
         },
         "goals": -1
       }
@@ -1959,14 +1909,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -2128,16 +2078,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -2175,7 +2125,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -2225,7 +2175,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -2275,7 +2225,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -2309,16 +2259,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -2528,14 +2478,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -2593,6 +2543,56 @@
       }
     },
     {
+      "id": "6acc33529878872a963a077c",
+      "provider_id": -1,
+      "date": "2026-12-28T12:45:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 1",
+        "number": 1,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 0,
+          "losses": 3,
+          "goals": {
+            "for": 2,
+            "against": 21,
+            "difference": -19
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      }
+    },
+    {
       "id": "6acc33539878872a963a07bc",
       "provider_id": -1,
       "date": "2026-12-28T13:00:00.000Z",
@@ -2628,16 +2628,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -2759,14 +2759,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -3006,7 +3006,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -3028,16 +3028,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -3078,16 +3078,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -3125,7 +3125,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -3378,14 +3378,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -3409,14 +3409,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -3656,7 +3656,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -3709,16 +3709,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -3828,16 +3828,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -3875,7 +3875,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -4128,14 +4128,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -4306,7 +4306,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -4359,16 +4359,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -4578,16 +4578,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -4625,7 +4625,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -4759,14 +4759,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -4878,14 +4878,14 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 14,
-            "against": 15,
-            "difference": -1
+            "against": 25,
+            "difference": -11
           },
           "points": 9
         },
@@ -4956,7 +4956,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 3,
@@ -5009,16 +5009,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 8,
+            "for": 18,
             "against": 2,
-            "difference": 6
+            "difference": 16
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -5173,7 +5173,7 @@
     {
       "rank": 3,
       "provider_id": 4389,
-      "name": "מ.כ. הפועל רמת ישי ",
+      "name": "מ.כ. הפועל רמת ישי",
       "games": 3,
       "wins": 3,
       "draws": 0,
@@ -5198,6 +5198,19 @@
     },
     {
       "rank": 5,
+      "provider_id": 6331,
+      "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+      "games": 3,
+      "wins": 3,
+      "draws": 0,
+      "losses": 0,
+      "gf": 18,
+      "ga": 2,
+      "gd": 16,
+      "points": 9
+    },
+    {
+      "rank": 6,
       "provider_id": 7709,
       "name": "ה.מטה אשר 3 \"צו פיוס\"",
       "games": 4,
@@ -5210,20 +5223,20 @@
       "points": 9
     },
     {
-      "rank": 6,
+      "rank": 7,
       "provider_id": 7471,
       "name": "מכבי צור שלום ק. ביאליק 2",
-      "games": 4,
+      "games": 5,
       "wins": 3,
       "draws": 0,
-      "losses": 1,
+      "losses": 2,
       "gf": 14,
-      "ga": 15,
-      "gd": -1,
+      "ga": 25,
+      "gd": -11,
       "points": 9
     },
     {
-      "rank": 7,
+      "rank": 8,
       "provider_id": 7700,
       "name": "מ.ס.קרית ים  2",
       "games": 4,
@@ -5234,19 +5247,6 @@
       "ga": 6,
       "gd": 4,
       "points": 7
-    },
-    {
-      "rank": 8,
-      "provider_id": 6331,
-      "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
-      "games": 2,
-      "wins": 2,
-      "draws": 0,
-      "losses": 0,
-      "gf": 8,
-      "ga": 2,
-      "gd": 6,
-      "points": 6
     },
     {
       "rank": 9,
