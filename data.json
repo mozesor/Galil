@@ -7,7 +7,7 @@
     "currentRoundNumber": 7,
     "currentRoundName": "מחזור 6"
   },
-  "fetchedAt": "2026-12-09T18:10:50.942Z",
+  "fetchedAt": "2026-12-10T07:45:45.767Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
