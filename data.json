@@ -7,7 +7,7 @@
     "currentRoundNumber": 6,
     "currentRoundName": "מחזור 5"
   },
-  "fetchedAt": "2026-12-13T10:53:18.006Z",
+  "fetchedAt": "2026-12-14T02:15:55.817Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -125,7 +125,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -309,16 +309,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": 0
       },
@@ -428,14 +428,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -656,7 +656,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -759,16 +759,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": 0
       },
@@ -909,14 +909,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -1006,7 +1006,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -1178,16 +1178,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": 1
       }
@@ -1278,16 +1278,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": 2
       }
@@ -1328,14 +1328,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -1559,14 +1559,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -1606,7 +1606,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -1696,7 +1696,7 @@
       "id": "6acc33539878872a963a07b5",
       "provider_id": -1,
       "date": "2026-12-13T13:45:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 5",
         "number": 5,
@@ -1709,18 +1709,18 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
-        "goals": -1
+        "goals": 7
       },
       "away": {
         "id": "68d612211b7b720e58adeed1",
@@ -1728,18 +1728,18 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
-        "goals": -1
+        "goals": 3
       }
     },
     {
@@ -1809,16 +1809,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -1928,14 +1928,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -2043,56 +2043,6 @@
       }
     },
     {
-      "id": "6acc33539878872a963a07d8",
-      "provider_id": -1,
-      "date": "2026-12-18T22:00:00.000Z",
-      "is_finished": false,
-      "round": {
-        "name": "מחזור 7",
-        "number": 7,
-        "type": "regular"
-      },
-      "venue": null,
-      "home": {
-        "id": "6acc33529878872a963a0788",
-        "provider_id": 3696,
-        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 0,
-          "draws": 0,
-          "losses": 4,
-          "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
-          },
-          "points": 0
-        },
-        "goals": -1
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef9d",
-        "provider_id": 6331,
-        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 3,
-          "wins": 2,
-          "draws": 0,
-          "losses": 1,
-          "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
-          },
-          "points": 6
-        },
-        "goals": -1
-      }
-    },
-    {
       "id": "6acc33539878872a963a07da",
       "provider_id": -1,
       "date": "2026-12-18T22:00:00.000Z",
@@ -2125,7 +2075,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -2175,7 +2125,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -2188,6 +2138,56 @@
             "difference": 51
           },
           "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6acc33539878872a963a07d8",
+      "provider_id": -1,
+      "date": "2026-12-21T16:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 7",
+        "number": 7,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
         },
         "goals": -1
       }
@@ -2225,7 +2225,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -2509,16 +2509,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -2559,14 +2559,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -2778,16 +2778,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -2828,14 +2828,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -3006,7 +3006,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3125,7 +3125,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3259,14 +3259,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -3478,16 +3478,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -3578,14 +3578,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -3656,7 +3656,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3875,7 +3875,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3909,14 +3909,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -4009,16 +4009,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -4228,16 +4228,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -4306,7 +4306,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -4328,14 +4328,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -4559,14 +4559,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -4625,7 +4625,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -4659,16 +4659,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -4956,7 +4956,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי",
+        "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -4978,16 +4978,16 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 0,
+          "games": 5,
+          "wins": 1,
           "draws": 1,
           "losses": 3,
           "goals": {
-            "for": 3,
-            "against": 9,
-            "difference": -6
+            "for": 10,
+            "against": 12,
+            "difference": -2
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -5078,14 +5078,14 @@
         "name": "מכבי עספיא 2",
         "has_logo": true,
         "stats": {
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 2,
-            "against": 21,
-            "difference": -19
+            "for": 5,
+            "against": 28,
+            "difference": -23
           },
           "points": 0
         },
@@ -5147,7 +5147,7 @@
     {
       "rank": 1,
       "provider_id": 4389,
-      "name": "מ.כ. הפועל רמת ישי",
+      "name": "מ.כ. הפועל רמת ישי ",
       "games": 4,
       "wins": 4,
       "draws": 0,
@@ -5263,6 +5263,19 @@
     },
     {
       "rank": 10,
+      "provider_id": 3129,
+      "name": "מ.כ. צעירי עילוט",
+      "games": 5,
+      "wins": 1,
+      "draws": 1,
+      "losses": 3,
+      "gf": 10,
+      "ga": 12,
+      "gd": -2,
+      "points": 4
+    },
+    {
+      "rank": 11,
       "provider_id": 8295,
       "name": "הפועל עכו 2 \"צו פיוס\"",
       "games": 5,
@@ -5275,7 +5288,7 @@
       "points": 3
     },
     {
-      "rank": 11,
+      "rank": 12,
       "provider_id": 2679,
       "name": "הפ' גליל עליון",
       "games": 3,
@@ -5288,29 +5301,16 @@
       "points": 1
     },
     {
-      "rank": 12,
-      "provider_id": 3129,
-      "name": "מ.כ. צעירי עילוט",
-      "games": 4,
-      "wins": 0,
-      "draws": 1,
-      "losses": 3,
-      "gf": 3,
-      "ga": 9,
-      "gd": -6,
-      "points": 1
-    },
-    {
       "rank": 13,
       "provider_id": 7299,
       "name": "מכבי עספיא 2",
-      "games": 3,
+      "games": 4,
       "wins": 0,
       "draws": 0,
-      "losses": 3,
-      "gf": 2,
-      "ga": 21,
-      "gd": -19,
+      "losses": 4,
+      "gf": 5,
+      "ga": 28,
+      "gd": -23,
       "points": 0
     },
     {
