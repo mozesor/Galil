@@ -4,10 +4,10 @@
     "name": "ליגת ילדים ג מפרץ",
     "league_id_param": 1276,
     "season_id": null,
-    "currentRoundNumber": 6,
-    "currentRoundName": "מחזור 5"
+    "currentRoundNumber": 8,
+    "currentRoundName": "מחזור 7"
   },
-  "fetchedAt": "2026-12-14T17:46:09.304Z",
+  "fetchedAt": "2026-12-15T13:34:52.781Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -88,9 +88,84 @@
       "number": 15,
       "name": "מחזור 15",
       "gamesCount": 7
+    },
+    {
+      "number": 16,
+      "name": "מחזור 16",
+      "gamesCount": 7
+    },
+    {
+      "number": 17,
+      "name": "מחזור 17",
+      "gamesCount": 7
+    },
+    {
+      "number": 18,
+      "name": "מחזור 18",
+      "gamesCount": 7
+    },
+    {
+      "number": 19,
+      "name": "מחזור 19",
+      "gamesCount": 7
+    },
+    {
+      "number": 20,
+      "name": "מחזור 20",
+      "gamesCount": 7
+    },
+    {
+      "number": 21,
+      "name": "מחזור 21",
+      "gamesCount": 7
+    },
+    {
+      "number": 22,
+      "name": "מחזור 22",
+      "gamesCount": 7
+    },
+    {
+      "number": 23,
+      "name": "מחזור 23",
+      "gamesCount": 7
+    },
+    {
+      "number": 24,
+      "name": "מחזור 24",
+      "gamesCount": 7
+    },
+    {
+      "number": 25,
+      "name": "מחזור 25",
+      "gamesCount": 7
+    },
+    {
+      "number": 26,
+      "name": "מחזור 26",
+      "gamesCount": 7
+    },
+    {
+      "number": 27,
+      "name": "מחזור 27",
+      "gamesCount": 7
+    },
+    {
+      "number": 28,
+      "name": "מחזור 28",
+      "gamesCount": 7
+    },
+    {
+      "number": 29,
+      "name": "מחזור 29",
+      "gamesCount": 7
+    },
+    {
+      "number": 30,
+      "name": "מחזור 30",
+      "gamesCount": 7
     }
   ],
-  "gamesCount": 101,
+  "gamesCount": 206,
   "games": [
     {
       "id": "6acc33529878872a963a0782",
@@ -1945,7 +2020,7 @@
     {
       "id": "6acc33539878872a963a07da",
       "provider_id": -1,
-      "date": "2026-12-18T22:00:00.000Z",
+      "date": "2026-12-19T07:00:00.000Z",
       "is_finished": false,
       "round": {
         "name": "מחזור 7",
@@ -5138,6 +5213,5256 @@
             "difference": 21
           },
           "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ab89156e447b1e227c",
+      "provider_id": -1,
+      "date": "2027-03-05T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 16",
+        "number": 16,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ab89156e447b1e227d",
+      "provider_id": -1,
+      "date": "2027-03-05T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 16",
+        "number": 16,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ab89156e447b1e227e",
+      "provider_id": -1,
+      "date": "2027-03-05T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 16",
+        "number": 16,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ab89156e447b1e227f",
+      "provider_id": -1,
+      "date": "2027-03-05T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 16",
+        "number": 16,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ab89156e447b1e2281",
+      "provider_id": -1,
+      "date": "2027-03-05T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 16",
+        "number": 16,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ab89156e447b1e2282",
+      "provider_id": -1,
+      "date": "2027-03-05T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 16",
+        "number": 16,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ab89156e447b1e2283",
+      "provider_id": -1,
+      "date": "2027-03-05T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 16",
+        "number": 16,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2285",
+      "provider_id": -1,
+      "date": "2027-03-12T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 17",
+        "number": 17,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2286",
+      "provider_id": -1,
+      "date": "2027-03-12T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 17",
+        "number": 17,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2287",
+      "provider_id": -1,
+      "date": "2027-03-12T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 17",
+        "number": 17,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2288",
+      "provider_id": -1,
+      "date": "2027-03-12T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 17",
+        "number": 17,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2289",
+      "provider_id": -1,
+      "date": "2027-03-12T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 17",
+        "number": 17,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e228a",
+      "provider_id": -1,
+      "date": "2027-03-12T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 17",
+        "number": 17,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e228b",
+      "provider_id": -1,
+      "date": "2027-03-12T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 17",
+        "number": 17,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e228d",
+      "provider_id": -1,
+      "date": "2027-03-19T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 18",
+        "number": 18,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e228e",
+      "provider_id": -1,
+      "date": "2027-03-19T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 18",
+        "number": 18,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e228f",
+      "provider_id": -1,
+      "date": "2027-03-19T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 18",
+        "number": 18,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2290",
+      "provider_id": -1,
+      "date": "2027-03-19T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 18",
+        "number": 18,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2291",
+      "provider_id": -1,
+      "date": "2027-03-19T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 18",
+        "number": 18,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2292",
+      "provider_id": -1,
+      "date": "2027-03-19T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 18",
+        "number": 18,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2293",
+      "provider_id": -1,
+      "date": "2027-03-19T22:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 18",
+        "number": 18,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2295",
+      "provider_id": -1,
+      "date": "2027-03-26T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 19",
+        "number": 19,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2296",
+      "provider_id": -1,
+      "date": "2027-03-26T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 19",
+        "number": 19,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2297",
+      "provider_id": -1,
+      "date": "2027-03-26T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 19",
+        "number": 19,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2298",
+      "provider_id": -1,
+      "date": "2027-03-26T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 19",
+        "number": 19,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e2299",
+      "provider_id": -1,
+      "date": "2027-03-26T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 19",
+        "number": 19,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e229a",
+      "provider_id": -1,
+      "date": "2027-03-26T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 19",
+        "number": 19,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e229b",
+      "provider_id": -1,
+      "date": "2027-03-26T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 19",
+        "number": 19,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e229d",
+      "provider_id": -1,
+      "date": "2027-04-02T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 20",
+        "number": 20,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e229e",
+      "provider_id": -1,
+      "date": "2027-04-02T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 20",
+        "number": 20,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e229f",
+      "provider_id": -1,
+      "date": "2027-04-02T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 20",
+        "number": 20,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a0",
+      "provider_id": -1,
+      "date": "2027-04-02T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 20",
+        "number": 20,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a1",
+      "provider_id": -1,
+      "date": "2027-04-02T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 20",
+        "number": 20,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a3",
+      "provider_id": -1,
+      "date": "2027-04-02T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 20",
+        "number": 20,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a4",
+      "provider_id": -1,
+      "date": "2027-04-02T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 20",
+        "number": 20,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a6",
+      "provider_id": -1,
+      "date": "2027-04-05T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 21",
+        "number": 21,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a7",
+      "provider_id": -1,
+      "date": "2027-04-05T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 21",
+        "number": 21,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a8",
+      "provider_id": -1,
+      "date": "2027-04-05T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 21",
+        "number": 21,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22a9",
+      "provider_id": -1,
+      "date": "2027-04-05T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 21",
+        "number": 21,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22aa",
+      "provider_id": -1,
+      "date": "2027-04-05T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 21",
+        "number": 21,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22ab",
+      "provider_id": -1,
+      "date": "2027-04-05T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 21",
+        "number": 21,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ac89156e447b1e22ac",
+      "provider_id": -1,
+      "date": "2027-04-05T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 21",
+        "number": 21,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22ae",
+      "provider_id": -1,
+      "date": "2027-04-09T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 22",
+        "number": 22,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22af",
+      "provider_id": -1,
+      "date": "2027-04-09T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 22",
+        "number": 22,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22b0",
+      "provider_id": -1,
+      "date": "2027-04-09T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 22",
+        "number": 22,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22b1",
+      "provider_id": -1,
+      "date": "2027-04-09T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 22",
+        "number": 22,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22b2",
+      "provider_id": -1,
+      "date": "2027-04-09T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 22",
+        "number": 22,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22b3",
+      "provider_id": -1,
+      "date": "2027-04-09T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 22",
+        "number": 22,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22b5",
+      "provider_id": -1,
+      "date": "2027-04-09T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 22",
+        "number": 22,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22b8",
+      "provider_id": -1,
+      "date": "2027-04-16T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 23",
+        "number": 23,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22b9",
+      "provider_id": -1,
+      "date": "2027-04-16T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 23",
+        "number": 23,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22ba",
+      "provider_id": -1,
+      "date": "2027-04-16T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 23",
+        "number": 23,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22bb",
+      "provider_id": -1,
+      "date": "2027-04-16T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 23",
+        "number": 23,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22bc",
+      "provider_id": -1,
+      "date": "2027-04-16T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 23",
+        "number": 23,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22bd",
+      "provider_id": -1,
+      "date": "2027-04-16T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 23",
+        "number": 23,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22be",
+      "provider_id": -1,
+      "date": "2027-04-16T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 23",
+        "number": 23,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c0",
+      "provider_id": -1,
+      "date": "2027-04-23T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 24",
+        "number": 24,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c1",
+      "provider_id": -1,
+      "date": "2027-04-23T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 24",
+        "number": 24,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c2",
+      "provider_id": -1,
+      "date": "2027-04-23T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 24",
+        "number": 24,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c3",
+      "provider_id": -1,
+      "date": "2027-04-23T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 24",
+        "number": 24,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c4",
+      "provider_id": -1,
+      "date": "2027-04-23T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 24",
+        "number": 24,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c5",
+      "provider_id": -1,
+      "date": "2027-04-23T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 24",
+        "number": 24,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c6",
+      "provider_id": -1,
+      "date": "2027-04-23T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 24",
+        "number": 24,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22c8",
+      "provider_id": -1,
+      "date": "2027-04-30T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 25",
+        "number": 25,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22ca",
+      "provider_id": -1,
+      "date": "2027-04-30T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 25",
+        "number": 25,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22cb",
+      "provider_id": -1,
+      "date": "2027-04-30T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 25",
+        "number": 25,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22cc",
+      "provider_id": -1,
+      "date": "2027-04-30T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 25",
+        "number": 25,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22cd",
+      "provider_id": -1,
+      "date": "2027-04-30T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 25",
+        "number": 25,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22ce",
+      "provider_id": -1,
+      "date": "2027-04-30T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 25",
+        "number": 25,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22cf",
+      "provider_id": -1,
+      "date": "2027-04-30T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 25",
+        "number": 25,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22d1",
+      "provider_id": -1,
+      "date": "2027-05-07T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 26",
+        "number": 26,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22d2",
+      "provider_id": -1,
+      "date": "2027-05-07T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 26",
+        "number": 26,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22d3",
+      "provider_id": -1,
+      "date": "2027-05-07T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 26",
+        "number": 26,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22d4",
+      "provider_id": -1,
+      "date": "2027-05-07T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 26",
+        "number": 26,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22d5",
+      "provider_id": -1,
+      "date": "2027-05-07T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 26",
+        "number": 26,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22d6",
+      "provider_id": -1,
+      "date": "2027-05-07T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 26",
+        "number": 26,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ad89156e447b1e22d7",
+      "provider_id": -1,
+      "date": "2027-05-07T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 26",
+        "number": 26,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22d9",
+      "provider_id": -1,
+      "date": "2027-05-14T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 27",
+        "number": 27,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22da",
+      "provider_id": -1,
+      "date": "2027-05-14T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 27",
+        "number": 27,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22dc",
+      "provider_id": -1,
+      "date": "2027-05-14T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 27",
+        "number": 27,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22dd",
+      "provider_id": -1,
+      "date": "2027-05-14T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 27",
+        "number": 27,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22de",
+      "provider_id": -1,
+      "date": "2027-05-14T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 27",
+        "number": 27,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22df",
+      "provider_id": -1,
+      "date": "2027-05-14T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 27",
+        "number": 27,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e0",
+      "provider_id": -1,
+      "date": "2027-05-14T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 27",
+        "number": 27,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e2",
+      "provider_id": -1,
+      "date": "2027-05-17T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 28",
+        "number": 28,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e3",
+      "provider_id": -1,
+      "date": "2027-05-17T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 28",
+        "number": 28,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e4",
+      "provider_id": -1,
+      "date": "2027-05-17T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 28",
+        "number": 28,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e5",
+      "provider_id": -1,
+      "date": "2027-05-17T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 28",
+        "number": 28,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e6",
+      "provider_id": -1,
+      "date": "2027-05-17T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 28",
+        "number": 28,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e7",
+      "provider_id": -1,
+      "date": "2027-05-17T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 28",
+        "number": 28,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22e8",
+      "provider_id": -1,
+      "date": "2027-05-17T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 28",
+        "number": 28,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22ea",
+      "provider_id": -1,
+      "date": "2027-05-21T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 29",
+        "number": 29,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22eb",
+      "provider_id": -1,
+      "date": "2027-05-21T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 29",
+        "number": 29,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22ec",
+      "provider_id": -1,
+      "date": "2027-05-21T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 29",
+        "number": 29,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22ee",
+      "provider_id": -1,
+      "date": "2027-05-21T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 29",
+        "number": 29,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22ef",
+      "provider_id": -1,
+      "date": "2027-05-21T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 29",
+        "number": 29,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f0",
+      "provider_id": -1,
+      "date": "2027-05-21T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 29",
+        "number": 29,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f1",
+      "provider_id": -1,
+      "date": "2027-05-21T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 29",
+        "number": 29,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e961b7b720e58c00498",
+        "provider_id": 4829,
+        "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 31,
+            "against": 2,
+            "difference": 29
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f3",
+      "provider_id": -1,
+      "date": "2027-05-28T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 30",
+        "number": 30,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee89",
+        "provider_id": 8484,
+        "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 37,
+            "against": 13,
+            "difference": 24
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f4",
+      "provider_id": -1,
+      "date": "2027-05-28T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 30",
+        "number": 30,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee74",
+        "provider_id": 7471,
+        "name": "מכבי צור שלום ק. ביאליק 2",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 24,
+            "against": 15,
+            "difference": 9
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6acc33529878872a963a0788",
+        "provider_id": 3696,
+        "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 2,
+            "against": 68,
+            "difference": -66
+          },
+          "points": 0
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f5",
+      "provider_id": -1,
+      "date": "2027-05-28T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 30",
+        "number": 30,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09eac1b7b720e58c01005",
+        "provider_id": 8368,
+        "name": "הפועל קרית חיים \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals": {
+            "for": 3,
+            "against": 39,
+            "difference": -36
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f6",
+      "provider_id": -1,
+      "date": "2027-05-28T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 30",
+        "number": 30,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68e09e9f1b7b720e58c00962",
+        "provider_id": 3129,
+        "name": "מ.כ. צעירי עילוט",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "goals": {
+            "for": 10,
+            "against": 12,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי ",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f7",
+      "provider_id": -1,
+      "date": "2027-05-28T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 30",
+        "number": 30,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adee75",
+        "provider_id": 8295,
+        "name": "הפועל עכו 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 8,
+            "against": 18,
+            "difference": -10
+          },
+          "points": 3
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9d",
+        "provider_id": 6331,
+        "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 8,
+            "against": 12,
+            "difference": -4
+          },
+          "points": 6
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f8",
+      "provider_id": -1,
+      "date": "2027-05-28T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 30",
+        "number": 30,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed1",
+        "provider_id": 7299,
+        "name": "מכבי עספיא 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "goals": {
+            "for": 5,
+            "against": 28,
+            "difference": -23
+          },
+          "points": 0
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef7c",
+        "provider_id": 7700,
+        "name": "מ.ס.קרית ים  2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "goals": {
+            "for": 10,
+            "against": 6,
+            "difference": 4
+          },
+          "points": 7
+        },
+        "goals": -1
+      }
+    },
+    {
+      "id": "6b2130ae89156e447b1e22f9",
+      "provider_id": -1,
+      "date": "2027-05-28T21:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 30",
+        "number": 30,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adef3d",
+        "provider_id": 5718,
+        "name": "בית\"ר נהריה 2 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 27,
+            "against": 6,
+            "difference": 21
+          },
+          "points": 12
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
         },
         "goals": -1
       }

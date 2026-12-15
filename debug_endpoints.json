@@ -2,8 +2,8 @@
   "leagueInfo": {
     "id": "689c7b852c807e5273a17c5a",
     "name": "ליגת ילדים ג מפרץ",
-    "currentRoundName": "מחזור 5",
-    "currentRoundNumber": 6,
+    "currentRoundName": "מחזור 7",
+    "currentRoundNumber": 8,
     "season_id": null
   },
   "roundParam": "round",
@@ -87,40 +87,115 @@
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=15",
       "ok": true,
-      "games": 0
+      "games": 7
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=16",
       "ok": true,
-      "games": 0
+      "games": 7
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=17",
       "ok": true,
-      "games": 0
+      "games": 7
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=18",
       "ok": true,
-      "games": 0
+      "games": 7
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=19",
       "ok": true,
-      "games": 0
+      "games": 7
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=20",
       "ok": true,
-      "games": 0
+      "games": 7
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=21",
       "ok": true,
-      "games": 0
+      "games": 7
     },
     {
       "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=22",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=23",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=24",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=25",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=26",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=27",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=28",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=29",
+      "ok": true,
+      "games": 7
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=30",
+      "ok": true,
+      "games": 0
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=31",
+      "ok": true,
+      "games": 0
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=32",
+      "ok": true,
+      "games": 0
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=33",
+      "ok": true,
+      "games": 0
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=34",
+      "ok": true,
+      "games": 0
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=35",
+      "ok": true,
+      "games": 0
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=36",
+      "ok": true,
+      "games": 0
+    },
+    {
+      "url": "https://vole.one.co.il/api/leagues/rounds?league_id=1276&round=37",
       "ok": true,
       "games": 0
     }
