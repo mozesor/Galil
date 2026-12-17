@@ -7,7 +7,7 @@
     "currentRoundNumber": 8,
     "currentRoundName": "מחזור 7"
   },
-  "fetchedAt": "2026-12-16T23:39:10.306Z",
+  "fetchedAt": "2026-12-17T03:57:19.829Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -200,7 +200,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -731,7 +731,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -1081,7 +1081,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -1681,7 +1681,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -1818,9 +1818,59 @@
       }
     },
     {
+      "id": "6acc33539878872a963a07da",
+      "provider_id": -1,
+      "date": "2026-12-19T07:00:00.000Z",
+      "is_finished": false,
+      "round": {
+        "name": "מחזור 7",
+        "number": 7,
+        "type": "regular"
+      },
+      "venue": null,
+      "home": {
+        "id": "68d612211b7b720e58adeed7",
+        "provider_id": 2679,
+        "name": "הפ' גליל עליון",
+        "has_logo": true,
+        "stats": {
+          "games": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 4,
+            "against": 9,
+            "difference": -5
+          },
+          "points": 1
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "6ab9c8e2068ef07a1cafbc3d",
+        "provider_id": 4389,
+        "name": "מ.כ. הפועל רמת ישי",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": {
+            "for": 53,
+            "against": 2,
+            "difference": 51
+          },
+          "points": 12
+        },
+        "goals": -1
+      }
+    },
+    {
       "id": "6acc33539878872a963a07d1",
       "provider_id": -1,
-      "date": "2026-12-18T22:00:00.000Z",
+      "date": "2026-12-20T12:30:00.000Z",
       "is_finished": false,
       "round": {
         "name": "מחזור 7",
@@ -1870,7 +1920,7 @@
     {
       "id": "6acc33539878872a963a07d6",
       "provider_id": -1,
-      "date": "2026-12-18T22:00:00.000Z",
+      "date": "2026-12-20T16:15:00.000Z",
       "is_finished": false,
       "round": {
         "name": "מחזור 7",
@@ -1879,25 +1929,6 @@
       },
       "venue": null,
       "home": {
-        "id": "68d612211b7b720e58adef8b",
-        "provider_id": 7917,
-        "name": "מכבי נווה שאנן 2",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 1,
-          "draws": 1,
-          "losses": 2,
-          "goals": {
-            "for": 12,
-            "against": 14,
-            "difference": -2
-          },
-          "points": 4
-        },
-        "goals": -1
-      },
-      "away": {
         "id": "68d612211b7b720e58adef07",
         "provider_id": 7709,
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
@@ -1915,12 +1946,31 @@
           "points": 9
         },
         "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef8b",
+        "provider_id": 7917,
+        "name": "מכבי נווה שאנן 2",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "goals": {
+            "for": 12,
+            "against": 14,
+            "difference": -2
+          },
+          "points": 4
+        },
+        "goals": -1
       }
     },
     {
       "id": "6acc33539878872a963a07d7",
       "provider_id": -1,
-      "date": "2026-12-18T22:00:00.000Z",
+      "date": "2026-12-21T13:00:00.000Z",
       "is_finished": false,
       "round": {
         "name": "מחזור 7",
@@ -1963,56 +2013,6 @@
             "difference": 4
           },
           "points": 7
-        },
-        "goals": -1
-      }
-    },
-    {
-      "id": "6acc33539878872a963a07da",
-      "provider_id": -1,
-      "date": "2026-12-19T07:00:00.000Z",
-      "is_finished": false,
-      "round": {
-        "name": "מחזור 7",
-        "number": 7,
-        "type": "regular"
-      },
-      "venue": null,
-      "home": {
-        "id": "68d612211b7b720e58adeed7",
-        "provider_id": 2679,
-        "name": "הפ' גליל עליון",
-        "has_logo": true,
-        "stats": {
-          "games": 3,
-          "wins": 0,
-          "draws": 1,
-          "losses": 2,
-          "goals": {
-            "for": 4,
-            "against": 9,
-            "difference": -5
-          },
-          "points": 1
-        },
-        "goals": -1
-      },
-      "away": {
-        "id": "6ab9c8e2068ef07a1cafbc3d",
-        "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 4,
-          "draws": 0,
-          "losses": 0,
-          "goals": {
-            "for": 53,
-            "against": 2,
-            "difference": 51
-          },
-          "points": 12
         },
         "goals": -1
       }
@@ -2250,7 +2250,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -2681,7 +2681,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3081,7 +3081,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3200,7 +3200,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3731,7 +3731,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -3950,7 +3950,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -4381,7 +4381,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -4700,7 +4700,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -5031,7 +5031,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -5431,7 +5431,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -5700,7 +5700,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -6400,7 +6400,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -6900,7 +6900,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -7050,7 +7050,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -7479,25 +7479,6 @@
       },
       "venue": null,
       "home": {
-        "id": "68d612211b7b720e58adef07",
-        "provider_id": 7709,
-        "name": "ה.מטה אשר 3 \"צו פיוס\"",
-        "has_logo": true,
-        "stats": {
-          "games": 4,
-          "wins": 3,
-          "draws": 0,
-          "losses": 1,
-          "goals": {
-            "for": 16,
-            "against": 6,
-            "difference": 10
-          },
-          "points": 9
-        },
-        "goals": -1
-      },
-      "away": {
         "id": "68d612211b7b720e58adef8b",
         "provider_id": 7917,
         "name": "מכבי נווה שאנן 2",
@@ -7513,6 +7494,25 @@
             "difference": -2
           },
           "points": 4
+        },
+        "goals": -1
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef07",
+        "provider_id": 7709,
+        "name": "ה.מטה אשר 3 \"צו פיוס\"",
+        "has_logo": true,
+        "stats": {
+          "games": 4,
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "goals": {
+            "for": 16,
+            "against": 6,
+            "difference": 10
+          },
+          "points": 9
         },
         "goals": -1
       }
@@ -7631,7 +7631,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -7681,7 +7681,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -8350,7 +8350,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -8431,7 +8431,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -9000,7 +9000,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -9181,7 +9181,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -9650,7 +9650,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -9931,7 +9931,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -10300,7 +10300,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 4,
@@ -10472,7 +10472,7 @@
     {
       "rank": 1,
       "provider_id": 4389,
-      "name": "מ.כ. הפועל רמת ישי ",
+      "name": "מ.כ. הפועל רמת ישי",
       "games": 4,
       "wins": 4,
       "draws": 0,
