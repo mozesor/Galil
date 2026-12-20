@@ -7,7 +7,7 @@
     "currentRoundNumber": 8,
     "currentRoundName": "מחזור 7"
   },
-  "fetchedAt": "2026-12-20T12:58:00.309Z",
+  "fetchedAt": "2026-12-20T17:36:23.165Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -184,14 +184,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -334,16 +334,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": 0
       },
@@ -553,16 +553,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": 2
       }
@@ -603,14 +603,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -634,14 +634,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -903,16 +903,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": 1
       }
@@ -1003,16 +1003,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": 3
       }
@@ -1203,14 +1203,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -1434,14 +1434,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -1484,16 +1484,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": 2
       },
@@ -1653,14 +1653,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -2434,16 +2434,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -2503,14 +2503,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -2784,14 +2784,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -3384,16 +3384,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -3434,14 +3434,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -3603,16 +3603,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -4034,16 +4034,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -4134,14 +4134,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -4253,14 +4253,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -4353,16 +4353,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -4684,16 +4684,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -4784,14 +4784,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -5003,14 +5003,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -5103,16 +5103,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -5353,16 +5353,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -5453,14 +5453,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -5734,14 +5734,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -5834,16 +5834,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -6003,14 +6003,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -6234,16 +6234,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -6484,14 +6484,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -6584,16 +6584,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -6653,16 +6653,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -6753,14 +6753,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -7234,14 +7234,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -7303,16 +7303,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -7384,16 +7384,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -7403,14 +7403,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -7953,16 +7953,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -7984,14 +7984,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -8053,14 +8053,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -8653,16 +8653,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -8703,14 +8703,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -8834,16 +8834,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -9303,16 +9303,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -9403,14 +9403,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -9484,14 +9484,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -9584,16 +9584,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -9953,16 +9953,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       }
@@ -10053,14 +10053,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -10234,14 +10234,14 @@
         "name": "הפועל קרית חיים \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals": {
             "for": 3,
-            "against": 39,
-            "difference": -36
+            "against": 44,
+            "difference": -41
           },
           "points": 0
         },
@@ -10334,16 +10334,16 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 1,
+          "games": 6,
+          "wins": 2,
           "draws": 0,
           "losses": 4,
           "goals": {
-            "for": 8,
+            "for": 13,
             "against": 18,
-            "difference": -10
+            "difference": -5
           },
-          "points": 3
+          "points": 6
         },
         "goals": -1
       },
@@ -10575,6 +10575,19 @@
     },
     {
       "rank": 9,
+      "provider_id": 8295,
+      "name": "הפועל עכו 2 \"צו פיוס\"",
+      "games": 6,
+      "wins": 2,
+      "draws": 0,
+      "losses": 4,
+      "gf": 13,
+      "ga": 18,
+      "gd": -5,
+      "points": 6
+    },
+    {
+      "rank": 10,
       "provider_id": 7917,
       "name": "מכבי נווה שאנן 2",
       "games": 4,
@@ -10587,7 +10600,7 @@
       "points": 4
     },
     {
-      "rank": 10,
+      "rank": 11,
       "provider_id": 3129,
       "name": "מ.כ. צעירי עילוט",
       "games": 5,
@@ -10598,19 +10611,6 @@
       "ga": 12,
       "gd": -2,
       "points": 4
-    },
-    {
-      "rank": 11,
-      "provider_id": 8295,
-      "name": "הפועל עכו 2 \"צו פיוס\"",
-      "games": 5,
-      "wins": 1,
-      "draws": 0,
-      "losses": 4,
-      "gf": 8,
-      "ga": 18,
-      "gd": -10,
-      "points": 3
     },
     {
       "rank": 12,
@@ -10642,13 +10642,13 @@
       "rank": 14,
       "provider_id": 8368,
       "name": "הפועל קרית חיים \"צו פיוס\"",
-      "games": 5,
+      "games": 6,
       "wins": 0,
       "draws": 0,
-      "losses": 5,
+      "losses": 6,
       "gf": 3,
-      "ga": 39,
-      "gd": -36,
+      "ga": 44,
+      "gd": -41,
       "points": 0
     },
     {
