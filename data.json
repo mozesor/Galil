@@ -7,7 +7,7 @@
     "currentRoundNumber": 8,
     "currentRoundName": "מחזור 7"
   },
-  "fetchedAt": "2026-12-21T14:25:47.998Z",
+  "fetchedAt": "2026-12-21T22:10:01.672Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -284,16 +284,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": 4
       },
@@ -353,14 +353,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -384,14 +384,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -403,16 +403,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": 2
       }
@@ -453,16 +453,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": 3
       }
@@ -584,16 +584,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": 6
       },
@@ -653,14 +653,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -784,16 +784,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": 18
       },
@@ -803,14 +803,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -834,14 +834,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -934,16 +934,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": 18
       },
@@ -953,14 +953,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -1053,16 +1053,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": 4
       }
@@ -1134,14 +1134,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -1253,14 +1253,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -1284,14 +1284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -1334,14 +1334,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -1353,14 +1353,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -1384,16 +1384,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": 10
       },
@@ -1503,16 +1503,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": 4
       }
@@ -1603,16 +1603,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": 0
       }
@@ -1703,14 +1703,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -1734,16 +1734,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": 6
       },
@@ -1753,16 +1753,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": 1
       }
@@ -1784,14 +1784,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -1971,7 +1971,7 @@
       "id": "6acc33539878872a963a07d7",
       "provider_id": 1158590,
       "date": "2026-12-21T13:00:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 7",
         "number": 7,
@@ -1984,18 +1984,18 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
-        "goals": -1
+        "goals": 9
       },
       "away": {
         "id": "68d612211b7b720e58adef7c",
@@ -2003,25 +2003,25 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
-        "goals": -1
+        "goals": 1
       }
     },
     {
       "id": "6acc33539878872a963a07ce",
       "provider_id": -1,
       "date": "2026-12-21T15:00:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 7",
         "number": 7,
@@ -2034,18 +2034,18 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
-        "goals": -1
+        "goals": 3
       },
       "away": {
         "id": "68d612211b7b720e58adee89",
@@ -2053,25 +2053,25 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
-        "goals": -1
+        "goals": 5
       }
     },
     {
       "id": "6acc33539878872a963a07d8",
       "provider_id": 1158591,
       "date": "2026-12-21T16:00:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 7",
         "number": 7,
@@ -2084,18 +2084,18 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
-        "goals": -1
+        "goals": 1
       },
       "away": {
         "id": "68d612211b7b720e58adef9d",
@@ -2103,18 +2103,18 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
-        "goals": -1
+        "goals": 8
       }
     },
     {
@@ -2234,16 +2234,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -2284,16 +2284,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -2334,16 +2334,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -2453,16 +2453,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -2553,16 +2553,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -2584,14 +2584,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -2603,14 +2603,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -2634,14 +2634,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -2703,16 +2703,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -2734,14 +2734,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -2803,16 +2803,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -2853,14 +2853,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -2934,16 +2934,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -2984,14 +2984,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -3053,14 +3053,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -3103,16 +3103,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -3134,16 +3134,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -3153,16 +3153,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -3184,14 +3184,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -3303,14 +3303,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -3353,16 +3353,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -3503,16 +3503,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -3553,14 +3553,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -3584,16 +3584,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -3634,14 +3634,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -3784,16 +3784,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -3803,14 +3803,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -3834,16 +3834,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -3853,14 +3853,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -3903,16 +3903,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -4053,14 +4053,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -4084,14 +4084,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -4103,16 +4103,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -4234,16 +4234,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -4284,14 +4284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -4303,14 +4303,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -4434,16 +4434,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -4484,14 +4484,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -4534,16 +4534,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -4603,14 +4603,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -4653,16 +4653,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -4734,14 +4734,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -4803,14 +4803,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -4853,16 +4853,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -4903,16 +4903,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -4934,14 +4934,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -5053,14 +5053,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -5084,16 +5084,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -5134,14 +5134,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -5253,16 +5253,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -5334,14 +5334,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -5384,16 +5384,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -5403,14 +5403,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -5484,16 +5484,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -5584,16 +5584,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -5603,16 +5603,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -5653,14 +5653,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -5753,16 +5753,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -5784,14 +5784,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -5803,14 +5803,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -5953,14 +5953,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -5984,14 +5984,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -6034,16 +6034,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -6134,14 +6134,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -6153,16 +6153,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -6203,16 +6203,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -6284,14 +6284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -6303,16 +6303,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -6334,16 +6334,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -6453,14 +6453,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -6534,14 +6534,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -6634,16 +6634,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -6703,14 +6703,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -6834,16 +6834,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -6884,16 +6884,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -6953,14 +6953,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -7003,16 +7003,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -7034,14 +7034,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -7084,16 +7084,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -7103,16 +7103,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -7153,14 +7153,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -7284,14 +7284,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -7334,16 +7334,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -7353,14 +7353,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -7534,14 +7534,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -7553,16 +7553,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -7584,16 +7584,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -7603,14 +7603,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -7703,16 +7703,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -7753,16 +7753,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -7784,14 +7784,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -7803,14 +7803,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -7834,16 +7834,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -8003,14 +8003,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -8034,16 +8034,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -8084,14 +8084,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -8203,16 +8203,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -8253,14 +8253,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -8284,14 +8284,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -8334,16 +8334,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -8384,16 +8384,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -8403,16 +8403,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -8453,14 +8453,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -8534,14 +8534,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -8584,16 +8584,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -8734,16 +8734,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -8784,14 +8784,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -8853,16 +8853,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -8903,14 +8903,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -9034,14 +9034,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -9053,16 +9053,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -9084,14 +9084,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -9103,16 +9103,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -9134,16 +9134,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -9284,14 +9284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -9334,16 +9334,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -9353,14 +9353,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -9503,16 +9503,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -9534,14 +9534,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -9553,14 +9553,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -9703,16 +9703,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -9753,14 +9753,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -9803,16 +9803,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -9834,14 +9834,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -9884,16 +9884,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       },
@@ -10003,14 +10003,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -10034,14 +10034,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -10084,16 +10084,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
           "goals": {
-            "for": 31,
-            "against": 2,
-            "difference": 29
+            "for": 40,
+            "against": 3,
+            "difference": 37
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -10134,16 +10134,16 @@
         "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 37,
-            "against": 13,
-            "difference": 24
+            "for": 42,
+            "against": 16,
+            "difference": 26
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -10203,14 +10203,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 2,
-            "against": 68,
-            "difference": -66
+            "for": 3,
+            "against": 76,
+            "difference": -73
           },
           "points": 0
         },
@@ -10284,14 +10284,14 @@
         "name": "מ.כ. צעירי עילוט",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "goals": {
-            "for": 10,
-            "against": 12,
-            "difference": -2
+            "for": 13,
+            "against": 17,
+            "difference": -4
           },
           "points": 4
         },
@@ -10353,16 +10353,16 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 8,
-            "against": 12,
-            "difference": -4
+            "for": 16,
+            "against": 13,
+            "difference": 3
           },
-          "points": 6
+          "points": 9
         },
         "goals": -1
       }
@@ -10403,14 +10403,14 @@
         "name": "מ.ס.קרית ים  2",
         "has_logo": true,
         "stats": {
-          "games": 4,
+          "games": 5,
           "wins": 2,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "goals": {
-            "for": 10,
-            "against": 6,
-            "difference": 4
+            "for": 11,
+            "against": 15,
+            "difference": -4
           },
           "points": 7
         },
@@ -10486,27 +10486,27 @@
       "rank": 2,
       "provider_id": 4829,
       "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
-      "games": 4,
-      "wins": 4,
+      "games": 5,
+      "wins": 5,
       "draws": 0,
       "losses": 0,
-      "gf": 31,
-      "ga": 2,
-      "gd": 29,
-      "points": 12
+      "gf": 40,
+      "ga": 3,
+      "gd": 37,
+      "points": 15
     },
     {
       "rank": 3,
       "provider_id": 8484,
       "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
-      "games": 5,
-      "wins": 4,
+      "games": 6,
+      "wins": 5,
       "draws": 0,
       "losses": 1,
-      "gf": 37,
-      "ga": 13,
-      "gd": 24,
-      "points": 12
+      "gf": 42,
+      "ga": 16,
+      "gd": 26,
+      "points": 15
     },
     {
       "rank": 4,
@@ -10549,29 +10549,29 @@
     },
     {
       "rank": 7,
-      "provider_id": 7700,
-      "name": "מ.ס.קרית ים  2",
+      "provider_id": 6331,
+      "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
       "games": 4,
-      "wins": 2,
-      "draws": 1,
+      "wins": 3,
+      "draws": 0,
       "losses": 1,
-      "gf": 10,
-      "ga": 6,
-      "gd": 4,
-      "points": 7
+      "gf": 16,
+      "ga": 13,
+      "gd": 3,
+      "points": 9
     },
     {
       "rank": 8,
-      "provider_id": 6331,
-      "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
-      "games": 3,
+      "provider_id": 7700,
+      "name": "מ.ס.קרית ים  2",
+      "games": 5,
       "wins": 2,
-      "draws": 0,
-      "losses": 1,
-      "gf": 8,
-      "ga": 12,
+      "draws": 1,
+      "losses": 2,
+      "gf": 11,
+      "ga": 15,
       "gd": -4,
-      "points": 6
+      "points": 7
     },
     {
       "rank": 9,
@@ -10603,13 +10603,13 @@
       "rank": 11,
       "provider_id": 3129,
       "name": "מ.כ. צעירי עילוט",
-      "games": 5,
+      "games": 6,
       "wins": 1,
       "draws": 1,
-      "losses": 3,
-      "gf": 10,
-      "ga": 12,
-      "gd": -2,
+      "losses": 4,
+      "gf": 13,
+      "ga": 17,
+      "gd": -4,
       "points": 4
     },
     {
@@ -10655,13 +10655,13 @@
       "rank": 15,
       "provider_id": 3696,
       "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
-      "games": 4,
+      "games": 5,
       "wins": 0,
       "draws": 0,
-      "losses": 4,
-      "gf": 2,
-      "ga": 68,
-      "gd": -66,
+      "losses": 5,
+      "gf": 3,
+      "ga": 76,
+      "gd": -73,
       "points": 0
     }
   ]
