@@ -7,7 +7,7 @@
     "currentRoundNumber": 9,
     "currentRoundName": "מחזור 8"
   },
-  "fetchedAt": "2026-12-22T17:47:02.620Z",
+  "fetchedAt": "2026-12-22T22:38:26.153Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -253,16 +253,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": 5
       }
@@ -334,14 +334,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -553,14 +553,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -753,16 +753,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": 2
       }
@@ -903,14 +903,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -1003,14 +1003,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -1153,16 +1153,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": 3
       }
@@ -1484,14 +1484,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -1534,16 +1534,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": 4
       },
@@ -1584,16 +1584,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": 10
       },
@@ -1903,14 +1903,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -2121,7 +2121,7 @@
       "id": "6acc33539878872a963a07e6",
       "provider_id": -1,
       "date": "2026-12-22T17:10:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 8",
         "number": 8,
@@ -2134,18 +2134,18 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
-        "goals": -1
+        "goals": 3
       },
       "away": {
         "id": "68d612211b7b720e58adee74",
@@ -2153,18 +2153,18 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
-        "goals": -1
+        "goals": 6
       }
     },
     {
@@ -2184,16 +2184,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -2834,16 +2834,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -3384,14 +3384,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -3453,16 +3453,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -3484,16 +3484,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -3603,14 +3603,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -4034,14 +4034,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -4203,16 +4203,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -4353,14 +4353,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -4684,14 +4684,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -4834,16 +4834,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -4953,16 +4953,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -5103,14 +5103,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -5353,14 +5353,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -5534,16 +5534,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -5684,16 +5684,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -5834,14 +5834,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -6053,16 +6053,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -6234,14 +6234,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -6434,16 +6434,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -6584,14 +6584,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -6653,14 +6653,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -6803,16 +6803,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -7184,16 +7184,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -7303,14 +7303,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -7384,14 +7384,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -7453,16 +7453,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -7934,16 +7934,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -7953,14 +7953,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -8103,16 +8103,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -8653,14 +8653,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -8684,16 +8684,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -8753,16 +8753,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -8834,14 +8834,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -9303,14 +9303,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -9434,16 +9434,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -9584,14 +9584,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -9953,14 +9953,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -10103,16 +10103,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -10184,16 +10184,16 @@
         "name": "מכבי צור שלום ק. ביאליק 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 24,
-            "against": 15,
-            "difference": 9
+            "for": 30,
+            "against": 18,
+            "difference": 12
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -10334,14 +10334,14 @@
         "name": "הפועל עכו 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "goals": {
-            "for": 13,
-            "against": 18,
-            "difference": -5
+            "for": 16,
+            "against": 24,
+            "difference": -8
           },
           "points": 6
         },
@@ -10510,6 +10510,19 @@
     },
     {
       "rank": 4,
+      "provider_id": 7471,
+      "name": "מכבי צור שלום ק. ביאליק 2",
+      "games": 6,
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "gf": 30,
+      "ga": 18,
+      "gd": 12,
+      "points": 15
+    },
+    {
+      "rank": 5,
       "provider_id": 5718,
       "name": "בית\"ר נהריה 2 \"צו פיוס\"",
       "games": 5,
@@ -10519,19 +10532,6 @@
       "gf": 27,
       "ga": 6,
       "gd": 21,
-      "points": 12
-    },
-    {
-      "rank": 5,
-      "provider_id": 7471,
-      "name": "מכבי צור שלום ק. ביאליק 2",
-      "games": 5,
-      "wins": 4,
-      "draws": 0,
-      "losses": 1,
-      "gf": 24,
-      "ga": 15,
-      "gd": 9,
       "points": 12
     },
     {
@@ -10577,13 +10577,13 @@
       "rank": 9,
       "provider_id": 8295,
       "name": "הפועל עכו 2 \"צו פיוס\"",
-      "games": 6,
+      "games": 7,
       "wins": 2,
       "draws": 0,
-      "losses": 4,
-      "gf": 13,
-      "ga": 18,
-      "gd": -5,
+      "losses": 5,
+      "gf": 16,
+      "ga": 24,
+      "gd": -8,
       "points": 6
     },
     {
