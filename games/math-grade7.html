@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מתמטיקה ז׳: מספרים שליליים וזוויות</title>
+<meta name="claude:search" content="עמוד תרגול במתמטיקה לכיתה ז׳ בעברית. יש בו ארבעה נושאים: מספרים שליליים על ציר המספרים, חיבור וחיסור מספרים שליליים, חיבור וחיסור זוויות וחוצה זווית. לכל נושא יש הסבר קצר, תרגילים שמתחלפים בלי סוף עם פתרון מוסבר, ומבחן תרגול של 16 שאלות עם ציון. מקלידים תשובות במקלדת מספרים שעל המסך.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Suez+One&display=swap">
+<style>
+/* Layout: a maths notebook. Squared-paper ground, one column, white cards; ink navy, one orange "pencil" accent. */
+:root{
+  --bg:#f5f7fc; --grid:#e2e8f4; --card:#ffffff; --ink:#172554; --muted:#55607f; --line:#cdd6e8;
+  --accent:#c2410c; --blue:#1d4ed8; --soft:#e8eefc;
+  --good:#15803d; --good-bg:#dcfce7; --bad:#b91c1c; --bad-bg:#fee2e2;
+  --display:"Suez One","Rubik","Arial Hebrew",Arial,sans-serif;
+  --body:"Rubik","Arial Hebrew","Noto Sans Hebrew",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0b1020; --grid:#151d36; --card:#131a30; --ink:#e7ecfa; --muted:#9aa6c8; --line:#2a3558;
+  --accent:#fb923c; --blue:#93b4ff; --soft:#1b2547;
+  --good:#4ade80; --good-bg:#12331f; --bad:#fca5a5; --bad-bg:#3d1717; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0b1020; --grid:#151d36; --card:#131a30; --ink:#e7ecfa; --muted:#9aa6c8; --line:#2a3558;
+  --accent:#fb923c; --blue:#93b4ff; --soft:#1b2547;
+  --good:#4ade80; --good-bg:#12331f; --bad:#fca5a5; --bad-bg:#3d1717; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
+.page{max-width:720px;margin:0 auto;padding-block:24px 64px;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(28px,6.4vw,40px)} h2{font-size:24px} h3{font-size:20px}
+p{margin:0} .muted{color:var(--muted)}
+.m{direction:ltr;unicode-bidi:isolate;font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+#app{display:flex;flex-direction:column;gap:16px}
+
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.topic{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;text-align:start;display:flex;gap:14px;align-items:center;min-width:0}
+.topic:hover{border-color:var(--blue)}
+.topic .n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--soft);color:var(--blue);display:grid;place-items:center;font-family:var(--display);font-size:22px}
+.topic b{display:block;font-weight:700}
+.topic small{color:var(--muted);font-size:15px}
+.exambtn{background:var(--accent);color:var(--card);border:0;border-radius:14px;padding:14px 18px;font-weight:700;font-size:20px;text-align:center}
+.rules ul{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px}
+
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.back{background:none;border:0;padding:4px 0;color:var(--blue);font-weight:700}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{background:none;border:0;padding:6px 16px;font-weight:500}
+.seg button[aria-pressed="true"]{background:var(--blue);color:var(--card)}
+details.lesson{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 18px}
+details.lesson summary{cursor:pointer;font-weight:700;color:var(--blue)}
+details.lesson .in{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+details.lesson ul{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px}
+.stats{display:flex;justify-content:space-between;color:var(--muted);font-size:16px;font-variant-numeric:tabular-nums;gap:10px;flex-wrap:wrap}
+.qtext{font-size:21px;font-weight:500}
+.fig{display:flex;justify-content:center;overflow-x:auto}
+svg{direction:ltr;max-width:100%;height:auto;display:block}
+svg.nl{width:100%;min-width:300px}
+svg.ang{width:340px}
+.ax{stroke:var(--ink);stroke-width:2}
+.tick{stroke:var(--ink);stroke-width:1.5}
+.zero{stroke-width:3}
+.lab{fill:var(--muted);font:500 13px var(--body);text-anchor:middle}
+.pt{fill:var(--accent)}
+.ptl{fill:var(--accent);font:700 17px var(--body);text-anchor:middle}
+.hop{fill:none;stroke:var(--blue);stroke-width:2.5;stroke-dasharray:5 4}
+.hopend{fill:var(--blue)}
+.ray{stroke:var(--ink);stroke-width:2.5;stroke-linecap:round}
+.rl{fill:var(--ink);font:700 17px var(--body);text-anchor:middle}
+.arc{fill:none;stroke:var(--blue);stroke-width:2.5}
+.arc.eq{stroke:var(--accent)}
+.al{fill:var(--blue);font:700 16px var(--body);text-anchor:middle}
+.al.eq{fill:var(--accent)}
+.vx{fill:var(--ink)}
+
+.ansrow{display:flex;justify-content:center;align-items:center;gap:6px}
+.box{min-width:120px;height:58px;border:2.5px solid var(--blue);border-radius:12px;display:grid;place-items:center;font-size:32px;font-weight:700;padding:0 14px;background:var(--bg);font-variant-numeric:tabular-nums}
+.unit{font-size:30px;font-weight:700}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:300px;width:100%;margin:0 auto;direction:ltr}
+.pad button{height:52px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-size:24px;font-weight:700}
+.pad button:active{background:var(--soft)}
+.go{background:var(--blue);color:var(--card);border:0;border-radius:12px;padding:12px 20px;font-weight:700;font-size:20px;max-width:300px;width:100%;margin:0 auto}
+.go.alt{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.cmp{display:flex;justify-content:center;gap:12px}
+.cbtn{width:76px;height:64px;border-radius:14px;border:2px solid var(--line);background:var(--bg);font-size:34px;font-weight:700}
+.cbtn.sel{border-color:var(--blue);background:var(--soft)}
+.fb{border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.fb.ok{background:var(--good-bg)} .fb.no{background:var(--bad-bg)}
+.fb h3{font-family:var(--body);font-weight:700;font-size:20px}
+.fb.ok h3{color:var(--good)} .fb.no h3{color:var(--bad)}
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.nav .go{margin:0;width:auto;flex:1;min-width:120px}
+.score{font-family:var(--display);font-size:56px;line-height:1;color:var(--blue);font-variant-numeric:tabular-nums}
+.rows{display:grid;grid-template-columns:1fr auto;gap:4px 18px;font-variant-numeric:tabular-nums}
+.rev{border-top:1.5px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.tag{font-weight:700} .tag.ok{color:var(--good)} .tag.no{color:var(--bad)}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>מתמטיקה ז׳: מספרים שליליים וזוויות</h1>
+    <p class="muted">חזרה למבחן לפי הנושאים של הקבוצה: ציר המספרים, חיבור וחיסור מספרים שליליים, חיבור וחיסור זוויות וחוצה זווית.</p>
+  </header>
+  <main id="app"></main>
+</div>
+
+<script>
+/* ---------- helpers ---------- */
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[R(0,a.length-1)];
+const nz=(a,b)=>{let v;do{v=R(a,b)}while(v===0);return v};
+const N=n=>n<0?'−'+(-n):''+n;                 // how a number is written
+const P=n=>n<0?'('+N(n)+')':N(n);             // with brackets when negative
+const m=s=>`<span class="m">${s}</span>`;     // maths, always left to right
+
+/* ---------- drawings ---------- */
+function numline(min,max,o={}){
+  const n=max-min,u=Math.min(34,Math.max(14,560/n)),W=n*u+48,y=o.arc?66:44,H=y+34,X=v=>24+(v-min)*u;
+  const step=n<=20?1:n<=40?2:5,lab=o.labels||(v=>v%step===0);
+  let s=`<svg class="nl" viewBox="0 0 ${W} ${H}" role="img" aria-label="ציר מספרים"><line x1="6" y1="${y}" x2="${W-6}" y2="${y}" class="ax"/>`;
+  s+=`<path d="M${W-14} ${y-6}L${W-4} ${y}L${W-14} ${y+6}M14 ${y-6}L4 ${y}L14 ${y+6}" class="ax" fill="none"/>`;
+  for(let v=min;v<=max;v++){
+    s+=`<line x1="${X(v)}" y1="${y-(v===0?9:6)}" x2="${X(v)}" y2="${y+(v===0?9:6)}" class="tick${v===0?' zero':''}"/>`;
+    if(lab(v))s+=`<text x="${X(v)}" y="${y+26}" class="lab">${N(v)}</text>`;
+  }
+  (o.pts||[]).forEach(p=>{s+=`<circle cx="${X(p.x)}" cy="${y}" r="6" class="pt"/><text x="${X(p.x)}" y="${y-14}" class="ptl">${p.l}</text>`});
+  if(o.arc){const a=X(o.arc.from),b=X(o.arc.to),top=y-8-Math.min(46,Math.abs(b-a)*.5+14);
+    s+=`<path d="M${a} ${y-9}Q${(a+b)/2} ${top-12} ${b} ${y-12}" class="hop"/><path d="M${b-6} ${y-20}L${b+6} ${y-20}L${b} ${y-9}Z" class="hopend"/><circle cx="${a}" cy="${y}" r="5" class="pt"/>`}
+  return s+'</svg>';
+}
+function hopLine(from,to){const lo=Math.min(from,to,0)-1,hi=Math.max(from,to,0)+1;return hi-lo>40?'':`<div class="fig">${numline(lo,hi,{arc:{from,to}})}</div>`}
+function angleFig(rays,arcs){
+  const cx=178,cy=196,L=150,rad=d=>d*Math.PI/180,pt=(d,r)=>[(cx+r*Math.cos(rad(d))).toFixed(1),(cy-r*Math.sin(rad(d))).toFixed(1)];
+  let s=`<svg class="ang" viewBox="0 0 360 232" role="img" aria-label="שרטוט של זוויות עם קודקוד B">`;
+  arcs.forEach(a=>{const r=a.r||46,[x1,y1]=pt(a.from,r),[x2,y2]=pt(a.to,r),[lx,ly]=pt((a.from+a.to)/2,r+24);
+    s+=`<path d="M${x1} ${y1}A${r} ${r} 0 0 0 ${x2} ${y2}" class="arc ${a.cls||''}"/>`;
+    if(a.label)s+=`<text x="${lx}" y="${+ly+6}" class="al ${a.cls||''}">${a.label}</text>`});
+  rays.forEach(q=>{const [x,y]=pt(q.d,L),[tx,ty]=pt(q.d,L+17);s+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" class="ray"/><text x="${tx}" y="${+ty+6}" class="rl">${q.n}</text>`});
+  return s+`<circle cx="${cx}" cy="${cy}" r="4.5" class="vx"/><text x="${cx}" y="${cy+24}" class="rl">B</text></svg>`;
+}
+const deg=v=>v+'°';
+
+/* ---------- question makers: each returns {q, fig, type, ans, unit, show, ex} ---------- */
+function genLine(lv){
+  const k=pick(lv===1?['read','cmp','cmp','move','opp','more']:['read','cmp','dist','dist','more','move']);
+  if(k==='read'){const x=nz(-8,8);
+    return {q:'איזה מספר מסומן על הציר באות A?',fig:numline(-9,9,{pts:[{x,l:'A'}],labels:lv===1?(v=>v%2===0):(v=>v%5===0)}),type:'num',ans:x,
+      ex:`הנקודה A נמצאת ${Math.abs(x)} צעדים ${x<0?'משמאל':'מימין'} לאפס, ולכן ${m('A = '+N(x))}.<div class="fig">${numline(-9,9,{pts:[{x,l:'A'}],labels:()=>true})}</div>`}}
+  if(k==='cmp'){const M=lv===1?15:60;let a=R(-M,M),b=R(-M,M);if(a===b)b=a+pick([-3,-1,1,2]);if(a>0&&b>0)a=-a;
+    const s=a<b?'<':'>',big=Math.max(a,b),show=N(a)+' '+s+' '+N(b);
+    return {q:`איזה סימן מתאים במקום הריבוע? ${m(N(a)+' ▢ '+N(b))}`,type:'cmp',ans:s,show,
+      ex:`על ציר המספרים ${m(N(big))} נמצא ימינה יותר, ולכן הוא הגדול: ${m(show)}.`+(a<0&&b<0?' בין שני מספרים שליליים, הגדול הוא זה שקרוב יותר לאפס.':'')}}
+  if(k==='move'){const a=R(-8,8),s=R(2,9),right=Math.random()<.5,res=right?a+s:a-s;
+    return {q:`עומדים על המספר ${m(N(a))} בציר המספרים וזזים ${s} צעדים ${right?'ימינה':'שמאלה'}. לאיזה מספר מגיעים?`,type:'num',ans:res,
+      ex:`${right?'ימינה פירושו לחבר':'שמאלה פירושו לחסר'}: ${m(N(a)+(right?' + ':' − ')+s+' = '+N(res))}.`+hopLine(a,res)}}
+  if(k==='opp'){const a=nz(-20,20);
+    return {q:`מהו המספר הנגדי למספר ${m(N(a))}?`,type:'num',ans:-a,
+      ex:`מספרים נגדיים נמצאים באותו מרחק מהאפס, משני הצדדים שלו. המספר הנגדי של ${m(N(a))} הוא ${m(N(-a))}.`}}
+  if(k==='more'){const a=R(-12,6),s=R(2,12),up=Math.random()<.5,res=up?a+s:a-s;
+    return {q:`איזה מספר ${up?'גדול':'קטן'} ב-${s} מהמספר ${m(N(a))}?`,type:'num',ans:res,
+      ex:`${up?'גדול ב-'+s+' פירושו '+s+' צעדים ימינה':'קטן ב-'+s+' פירושו '+s+' צעדים שמאלה'}: ${m(N(a)+(up?' + ':' − ')+s+' = '+N(res))}.`+hopLine(a,res)}}
+  let a=R(-12,-1),b=R(-6,12);if(a===b)b++;if(a>b)[a,b]=[b,a];
+  return {q:`מה המרחק על ציר המספרים בין ${m(N(a))} לבין ${m(N(b))}?`,type:'num',ans:b-a,
+    ex:`מהמספר ${m(N(a))} עד המספר ${m(N(b))} יש ${b-a} צעדים: ${m(N(b)+' − '+P(a)+' = '+(b-a))}.`+hopLine(a,b)};
+}
+function chain(t){let orig=N(t[0]),simp=N(t[0]),val=t[0];
+  for(const [op,b] of t.slice(1)){orig+=` ${op==='+'?'+':'−'} ${P(b)}`;const e=op==='+'?b:-b;simp+=e<0?` − ${-e}`:` + ${e}`;val+=e}
+  return {orig,simp,val}}
+function genAdd(lv){
+  if(lv===1){let a,b,op;do{a=R(-12,12);b=nz(-12,12);op=pick(['+','-'])}while(a>=0&&b>0&&(op==='+'||a>=b));
+    const c=chain([a,[op,b]]),e=c.val-a;
+    const rule=b<0?(op==='+'?'חיבור מספר שלילי הוא כמו חיסור. ':'חיסור מספר שלילי הוא כמו חיבור המספר הנגדי. '):'';
+    return {q:`חשבו: ${m(c.orig+' = ?')}`,type:'num',ans:c.val,
+      ex:rule+m(c.orig+(c.orig!==c.simp?' = '+c.simp:'')+' = '+N(c.val))+`. מתחילים במספר ${m(N(a))} וזזים ${Math.abs(e)} צעדים ${e>0?'ימינה':'שמאלה'}.`+hopLine(a,c.val)}}
+  if(Math.random()<.6){let a,b,d,o1,o2;do{a=R(-15,15);b=nz(-12,12);d=nz(-12,12);o1=pick(['+','-']);o2=pick(['+','-'])}while(b>0&&d>0);
+    const c=chain([a,[o1,b],[o2,d]]);
+    return {q:`חשבו: ${m(c.orig+' = ?')}`,type:'num',ans:c.val,
+      ex:`קודם פותחים את הסוגריים, ואז מחשבים משמאל לימין: ${m(c.orig+' = '+c.simp+' = '+N(c.val))}.`}}
+  const b=nz(-12,12),x=R(-12,12),op=pick(['+','-']),c=op==='+'?x+b:x-b,o=op==='+'?'+':'−';
+  return {q:`מה המספר החסר? ${m('▢ '+o+' '+P(b)+' = '+N(c))}`,type:'num',ans:x,
+    ex:(op==='+'?`הפעולה ההפוכה לחיבור היא חיסור: ${m(N(c)+' − '+P(b)+' = '+N(x))}.`:`הפעולה ההפוכה לחיסור היא חיבור: ${m(N(c)+' + '+P(b)+' = '+N(x))}.`)+` בדיקה: ${m(N(x)+' '+o+' '+P(b)+' = '+N(c))}.`};
+}
+function genAng(lv){
+  if(lv===1){let a,b;do{a=R(15,85);b=R(15,85)}while(a+b>170);const W=a+b,k=pick(['sum','sum','partC','partA']);
+    const rays=[{n:'C',d:0},{n:'D',d:b},{n:'A',d:W}];
+    if(k==='sum')return {q:`בשרטוט: ${m('∢ABD = '+deg(a))} וגם ${m('∢DBC = '+deg(b))}. מה גודל הזווית ${m('∢ABC')}?`,fig:angleFig(rays,[{from:0,to:b,label:deg(b)},{from:b,to:W,label:deg(a)}]),type:'num',unit:'°',ans:W,
+      ex:`הזווית הגדולה שווה לסכום שני החלקים שלה: ${m('∢ABC = ∢ABD + ∢DBC = '+deg(a)+' + '+deg(b)+' = '+deg(W))}.`};
+    if(k==='partC')return {q:`בשרטוט: ${m('∢ABC = '+deg(W))} וגם ${m('∢ABD = '+deg(a))}. מה גודל הזווית ${m('∢DBC')}?`,fig:angleFig(rays,[{from:0,to:b,label:'?'},{from:b,to:W,label:deg(a)}]),type:'num',unit:'°',ans:b,
+      ex:`מחסרים מהזווית הגדולה את החלק שידוע: ${m('∢DBC = ∢ABC − ∢ABD = '+deg(W)+' − '+deg(a)+' = '+deg(b))}.`};
+    return {q:`בשרטוט: ${m('∢ABC = '+deg(W))} וגם ${m('∢DBC = '+deg(b))}. מה גודל הזווית ${m('∢ABD')}?`,fig:angleFig(rays,[{from:0,to:b,label:deg(b)},{from:b,to:W,label:'?'}]),type:'num',unit:'°',ans:a,
+      ex:`מחסרים מהזווית הגדולה את החלק שידוע: ${m('∢ABD = ∢ABC − ∢DBC = '+deg(W)+' − '+deg(b)+' = '+deg(a))}.`}}
+  let a,b,c;do{a=R(15,60);b=R(15,60);c=R(15,60)}while(a+b+c>170);const W=a+b+c,k=pick(['whole','mid','two']);
+  const rays=[{n:'C',d:0},{n:'E',d:c},{n:'D',d:b+c},{n:'A',d:W}];
+  if(k==='whole')return {q:`בשרטוט: ${m('∢ABD = '+deg(a))}, ${m('∢DBE = '+deg(b))} וגם ${m('∢EBC = '+deg(c))}. מה גודל הזווית ${m('∢ABC')}?`,fig:angleFig(rays,[{from:0,to:c,label:deg(c)},{from:c,to:b+c,label:deg(b)},{from:b+c,to:W,label:deg(a)}]),type:'num',unit:'°',ans:W,
+    ex:`מחברים את שלושת החלקים: ${m('∢ABC = '+deg(a)+' + '+deg(b)+' + '+deg(c)+' = '+deg(W))}.`};
+  if(k==='mid')return {q:`בשרטוט: ${m('∢ABC = '+deg(W))}, ${m('∢ABD = '+deg(a))} וגם ${m('∢EBC = '+deg(c))}. מה גודל הזווית ${m('∢DBE')}?`,fig:angleFig(rays,[{from:0,to:c,label:deg(c)},{from:c,to:b+c,label:'?'},{from:b+c,to:W,label:deg(a)}]),type:'num',unit:'°',ans:b,
+    ex:`מחסרים מהזווית הגדולה את שני החלקים הידועים: ${m('∢DBE = '+deg(W)+' − '+deg(a)+' − '+deg(c)+' = '+deg(b))}.`};
+  return {q:`בשרטוט: ${m('∢ABC = '+deg(W))} וגם ${m('∢EBC = '+deg(c))}. מה גודל הזווית ${m('∢ABE')}?`,fig:angleFig(rays,[{from:0,to:c,label:deg(c)},{from:c,to:W,label:'?',r:64}]),type:'num',unit:'°',ans:W-c,
+    ex:`הזווית ${m('∢ABE')} היא מה שנשאר מהזווית הגדולה אחרי שמורידים את ${m('∢EBC')}: ${m('∢ABE = '+deg(W)+' − '+deg(c)+' = '+deg(W-c))}.`};
+}
+function genBis(lv){
+  if(lv===1){const h=R(10,85),W=2*h,k=pick(['half','half','whole','other']),rays=[{n:'C',d:0},{n:'D',d:h},{n:'A',d:W}];
+    const arcs=(l1,l2)=>[{from:0,to:h,label:l1,cls:'eq'},{from:h,to:W,label:l2,cls:'eq',r:54}];
+    if(k==='half')return {q:`הקרן BD חוצה את הזווית ${m('∢ABC')}, ונתון ${m('∢ABC = '+deg(W))}. מה גודל הזווית ${m('∢ABD')}?`,fig:angleFig(rays,arcs('','?')),type:'num',unit:'°',ans:h,
+      ex:`חוצה זווית מחלק את הזווית לשני חלקים שווים: ${m('∢ABD = '+deg(W)+' : 2 = '+deg(h))}.`};
+    if(k==='whole')return {q:`הקרן BD חוצה את הזווית ${m('∢ABC')}, ונתון ${m('∢ABD = '+deg(h))}. מה גודל הזווית ${m('∢ABC')}?`,fig:angleFig(rays,arcs('',deg(h))),type:'num',unit:'°',ans:W,
+      ex:`שני החלקים שווים, ולכן הזווית כולה גדולה פי 2: ${m('∢ABC = 2 · '+deg(h)+' = '+deg(W))}.`};
+    return {q:`הקרן BD חוצה את הזווית ${m('∢ABC')}, ונתון ${m('∢ABD = '+deg(h))}. מה גודל הזווית ${m('∢DBC')}?`,fig:angleFig(rays,arcs('?',deg(h))),type:'num',unit:'°',ans:h,
+      ex:`חוצה זווית מחלק את הזווית לשתי זוויות שוות, ולכן ${m('∢DBC = ∢ABD = '+deg(h))}.`}}
+  const k=pick(['quarter','plus','minus']);
+  if(k==='quarter'){const W=R(10,40)*4,rays=[{n:'C',d:0},{n:'D',d:W/2},{n:'E',d:3*W/4},{n:'A',d:W}];
+    return {q:`נתון ${m('∢ABC = '+deg(W))}. הקרן BD חוצה את ${m('∢ABC')}, והקרן BE חוצה את ${m('∢ABD')}. מה גודל הזווית ${m('∢EBC')}?`,fig:angleFig(rays,[{from:0,to:W/2,label:'',cls:'eq'},{from:W/2,to:3*W/4,label:''},{from:3*W/4,to:W,label:''}]),type:'num',unit:'°',ans:3*W/4,
+      ex:`שלב 1: ${m('∢ABD = ∢DBC = '+deg(W)+' : 2 = '+deg(W/2))}. שלב 2: ${m('∢EBD = '+deg(W/2)+' : 2 = '+deg(W/4))}. שלב 3: ${m('∢EBC = ∢EBD + ∢DBC = '+deg(W/4)+' + '+deg(W/2)+' = '+deg(3*W/4))}.`}}
+  let al,h;do{al=R(20,70);h=R(10,45)}while(al+2*h>170);const W=al+2*h,rays=[{n:'C',d:0},{n:'E',d:h},{n:'D',d:2*h},{n:'A',d:W}];
+  const fig=angleFig(rays,[{from:0,to:h,label:'',cls:'eq'},{from:h,to:2*h,label:'',cls:'eq',r:54},{from:2*h,to:W,label:deg(al)}]);
+  if(k==='plus')return {q:`בשרטוט: ${m('∢ABD = '+deg(al))} וגם ${m('∢DBC = '+deg(2*h))}. הקרן BE חוצה את ${m('∢DBC')}. מה גודל הזווית ${m('∢ABE')}?`,fig,type:'num',unit:'°',ans:al+h,
+    ex:`שלב 1: ${m('∢DBE = '+deg(2*h)+' : 2 = '+deg(h))}. שלב 2: ${m('∢ABE = ∢ABD + ∢DBE = '+deg(al)+' + '+deg(h)+' = '+deg(al+h))}.`};
+  return {q:`בשרטוט: ${m('∢ABC = '+deg(W))} וגם ${m('∢ABD = '+deg(al))}. הקרן BE חוצה את ${m('∢DBC')}. מה גודל הזווית ${m('∢EBC')}?`,fig,type:'num',unit:'°',ans:h,
+    ex:`שלב 1: ${m('∢DBC = ∢ABC − ∢ABD = '+deg(W)+' − '+deg(al)+' = '+deg(2*h))}. שלב 2: ${m('∢EBC = '+deg(2*h)+' : 2 = '+deg(h))}.`};
+}
+
+/* ---------- lessons ---------- */
+const TOPICS=[
+ {name:'מספרים על ציר המספרים',sub:'שליליים, השוואה, מספר נגדי',gen:genLine,lesson:()=>`<ul>
+   <li>על ציר המספרים האפס באמצע. מימין לו המספרים החיוביים, ומשמאל לו המספרים השליליים.</li>
+   <li>ככל שמספר נמצא <b>ימינה יותר</b>, הוא <b>גדול יותר</b>. לכן ${m('−2 > −7')}, וכל מספר שלילי קטן מאפס.</li>
+   <li><b>מספרים נגדיים</b> נמצאים באותו מרחק מהאפס, משני הצדדים: ${m('4')} ו-${m('−4')}.</li>
+   <li>בשרטוט: ${m('A = −5')}, ${m('B = 3')}.</li></ul><div class="fig">${numline(-8,8,{pts:[{x:-5,l:'A'},{x:3,l:'B'}]})}</div>`},
+ {name:'חיבור וחיסור מספרים שליליים',sub:'כולל סוגריים ומספר חסר',gen:genAdd,lesson:()=>`<ul>
+   <li><b>לחבר</b> מספר חיובי: זזים ימינה. <b>לחסר</b> מספר חיובי: זזים שמאלה.</li>
+   <li>חיבור מספר שלילי הוא כמו חיסור: ${m('3 + (−5) = 3 − 5 = −2')}.</li>
+   <li>חיסור מספר שלילי הוא כמו חיבור: ${m('3 − (−5) = 3 + 5 = 8')}.</li>
+   <li>שני שליליים: מחברים וכותבים מינוס: ${m('−4 + (−3) = −7')}.</li>
+   <li>סימנים שונים: מחסרים, והסימן הוא של המספר הרחוק יותר מהאפס: ${m('−9 + 4 = −5')}.</li></ul>
+   <p class="muted">בשרטוט: ${m('3 + (−5) = −2')}. מתחילים ב-3 וזזים 5 צעדים שמאלה.</p><div class="fig">${numline(-4,5,{arc:{from:3,to:-2}})}</div>`},
+ {name:'חיבור וחיסור זוויות',sub:'זווית שמחולקת לחלקים',gen:genAng,lesson:()=>`<ul>
+   <li>קוראים לזווית בשלוש אותיות, והאות האמצעית היא הקודקוד: ${m('∢ABC')} היא הזווית שהקודקוד שלה B.</li>
+   <li>קרן שיוצאת מהקודקוד ועוברת בתוך הזווית מחלקת אותה לשתי זוויות. הזווית הגדולה שווה לסכום שלהן: ${m('∢ABC = ∢ABD + ∢DBC')}.</li>
+   <li>כדי למצוא חלק אחד, מחסרים: ${m('∢DBC = ∢ABC − ∢ABD')}.</li>
+   <li>בשרטוט: ${m('∢ABC = 40° + 30° = 70°')}.</li></ul><div class="fig">${angleFig([{n:'C',d:0},{n:'D',d:30},{n:'A',d:70}],[{from:0,to:30,label:'30°'},{from:30,to:70,label:'40°'}])}</div>`},
+ {name:'חוצה זווית',sub:'שני חלקים שווים',gen:genBis,lesson:()=>`<ul>
+   <li><b>חוצה זווית</b> הוא קרן שיוצאת מהקודקוד ומחלקת את הזווית לשתי זוויות <b>שוות</b>.</li>
+   <li>אם BD חוצה את ${m('∢ABC')}, אז ${m('∢ABD = ∢DBC = ∢ABC : 2')}.</li>
+   <li>ולהפך: ${m('∢ABC = 2 · ∢ABD')}.</li>
+   <li>בשרטוט: ${m('∢ABC = 80°')}, ולכן כל חלק הוא ${m('40°')}.</li></ul><div class="fig">${angleFig([{n:'C',d:0},{n:'D',d:40},{n:'A',d:80}],[{from:0,to:40,label:'40°',cls:'eq'},{from:40,to:80,label:'40°',cls:'eq',r:54}])}</div>`}
+];
+window.__gen=TOPICS.map(t=>t.gen);
+
+/* ---------- screens ---------- */
+const app=document.getElementById('app');
+const PAD=`<div class="pad">${[1,2,3,4,5,6,7,8,9].map(d=>`<button type="button" data-k="${d}">${d}</button>`).join('')}<button type="button" data-k="s" aria-label="מינוס">−</button><button type="button" data-k="0">0</button><button type="button" data-k="b" aria-label="מחיקה">⌫</button></div>`;
+let S={view:'home'};
+const parse=s=>s.startsWith('−')?-(+s.slice(1)):+s;
+const right=(q,v)=>q.type==='cmp'?v===q.ans:(v!==''&&v!=='−'&&parse(v)===q.ans);
+const fmt=q=>q.type==='cmp'?q.show:N(q.ans)+(q.unit||'');
+const qBlock=q=>`<div class="qtext">${q.q}</div>${q.fig?`<div class="fig">${q.fig}</div>`:''}`;
+const inputBlock=(q,v)=>q.type==='cmp'
+  ?`<div class="cmp" dir="ltr">${['<','=','>'].map(s=>`<button type="button" class="cbtn${v===s?' sel':''}" data-cmp="${s}" aria-label="${s==='<'?'קטן מ':s==='>'?'גדול מ':'שווה'}">${s}</button>`).join('')}</div>`
+  :`<div class="ansrow" dir="ltr"><span class="box" id="disp">${v||'&nbsp;'}</span>${q.unit?`<span class="unit">${q.unit}</span>`:''}</div>${PAD}`;
+
+function home(){S={view:'home'};
+  app.innerHTML=`<div class="topics">${TOPICS.map((t,i)=>`<button type="button" class="topic" data-topic="${i}"><span class="n">${i+1}</span><span><b>${t.name}</b><small>${t.sub}</small></span></button>`).join('')}</div>
+  <button type="button" class="exambtn" data-exam>מבחן תרגול: 16 שאלות</button>
+  <div class="card rules"><h2>הכללים בקצרה</h2><ul>
+    <li>ימינה על הציר = גדול יותר. ${m('−2 > −7')}.</li>
+    <li>${m('a + (−b) = a − b')}, וגם ${m('a − (−b) = a + b')}.</li>
+    <li>זווית גדולה = סכום החלקים שלה. חלק = הזווית הגדולה פחות החלק האחר.</li>
+    <li>חוצה זווית מחלק את הזווית לשני חלקים שווים.</li></ul></div>`}
+function startTopic(i){S={view:'topic',t:i,lv:1,ok:0,total:0,streak:0,open:false};nextQ()}
+function nextQ(){S.q=TOPICS[S.t].gen(S.lv);S.v='';S.done=false;draw()}
+function draw(){
+  if(S.view==='topic'){const t=TOPICS[S.t],q=S.q,ok=S.done&&right(q,S.v);
+    app.innerHTML=`<div class="bar"><button type="button" class="back" data-home>→ לכל הנושאים</button><div class="seg" role="group" aria-label="רמה"><button type="button" data-lv="1" aria-pressed="${S.lv===1}">רגיל</button><button type="button" data-lv="2" aria-pressed="${S.lv===2}">אתגר</button></div></div>
+    <h2>${t.name}</h2>
+    <details class="lesson" id="lesson"${S.open?' open':''}><summary>הסבר קצר על הנושא</summary><div class="in">${t.lesson()}</div></details>
+    <div class="card"><div class="stats"><span>נכון: ${S.ok} מתוך ${S.total}</span><span>${S.streak>1?'רצף: '+S.streak:''}</span></div>
+    ${qBlock(q)}
+    ${S.done?`<div class="fb ${ok?'ok':'no'}" aria-live="polite"><h3>${ok?'נכון!':'לא מדויק. התשובה הנכונה: '+m(fmt(q))}</h3><div>${q.ex}</div></div><button type="button" class="go" data-next>השאלה הבאה</button>`
+            :inputBlock(q,S.v)+(q.type==='cmp'?'':'<button type="button" class="go" data-check>בדיקה</button>')}</div>`;
+    document.getElementById('lesson').addEventListener('toggle',e=>{S.open=e.target.open});
+  }else if(S.view==='exam'){const q=S.qs[S.i],v=S.a[S.i],last=S.i===S.qs.length-1;
+    app.innerHTML=`<div class="bar"><button type="button" class="back" data-home>→ יציאה מהמבחן</button><span class="muted">שאלה ${S.i+1} מתוך ${S.qs.length}</span></div>
+    <div class="card"><p class="muted">${TOPICS[q.t].name}</p>${qBlock(q)}${inputBlock(q,v)}
+    <div class="nav"><button type="button" class="go alt" data-prev${S.i===0?' disabled':''}>הקודמת</button><button type="button" class="go" data-fwd>${last?'סיום והגשה':'הבאה'}</button></div></div>`;
+  }else if(S.view==='result'){const n=S.qs.length,okN=S.qs.filter((q,i)=>right(q,S.a[i])).length,pct=Math.round(okN/n*100);
+    app.innerHTML=`<div class="card"><p class="muted">הציון במבחן התרגול</p><p class="score">${pct}</p>
+    <p><b>${pct>=90?'מצוין! מוכנים למבחן.':pct>=70?'טוב מאוד. שווה לתרגל את הנושאים שבהם היו טעויות.':'כדאי לחזור על ההסברים ולתרגל עוד לפני המבחן.'}</b> ${okN} תשובות נכונות מתוך ${n}.</p>
+    <div class="rows">${TOPICS.map((t,k)=>`<span>${t.name}</span><b>${S.qs.filter((q,i)=>q.t===k&&right(q,S.a[i])).length} / ${S.qs.filter(q=>q.t===k).length}</b>`).join('')}</div>
+    <div class="nav"><button type="button" class="go" data-exam>מבחן חדש</button><button type="button" class="go alt" data-home>לכל הנושאים</button></div></div>
+    <div class="card"><h2>כל השאלות והפתרונות</h2>${S.qs.map((q,i)=>{const ok=right(q,S.a[i]);return `<div class="rev"><p class="tag ${ok?'ok':'no'}">שאלה ${i+1}: ${ok?'נכון':'לא נכון'}</p>${qBlock(q)}<p>התשובה שלך: ${S.a[i]?m(S.a[i]+(q.unit&&q.type!=='cmp'?q.unit:'')):'לא נענתה'} · התשובה הנכונה: ${m(fmt(q))}</p><div>${q.ex}</div></div>`}).join('')}</div>`;
+    window.scrollTo({top:0});
+  }
+}
+function startExam(){const qs=[];TOPICS.forEach((t,k)=>[1,1,1,2].forEach(lv=>{const q=t.gen(lv);q.t=k;qs.push(q)}));S={view:'exam',qs,a:qs.map(()=>''),i:0};draw()}
+function key(k){
+  const ex=S.view==='exam';if(S.view==='topic'&&S.done)return;if(!ex&&S.view!=='topic')return;
+  const q=ex?S.qs[S.i]:S.q;if(q.type==='cmp')return;
+  let v=ex?S.a[S.i]:S.v;
+  if(k==='b')v=v.slice(0,-1);else if(k==='s')v=v.startsWith('−')?v.slice(1):'−'+v;else if(v.replace('−','').length<4)v=(v==='0'||v==='−0'?v.slice(0,-1):v)+k;
+  if(ex)S.a[S.i]=v;else S.v=v;
+  const d=document.getElementById('disp');if(d)d.innerHTML=v||'&nbsp;';
+}
+function check(){if(S.view!=='topic'||S.done||S.v===''||S.v==='−')return;S.done=true;S.total++;if(right(S.q,S.v)){S.ok++;S.streak++}else S.streak=0;draw()}
+app.addEventListener('click',e=>{const T=s=>e.target.closest(s);let el;
+  if(T('[data-home]'))return home();
+  if(el=T('[data-topic]'))return startTopic(+el.dataset.topic);
+  if(T('[data-exam]'))return startExam();
+  if(el=T('[data-lv]')){S.lv=+el.dataset.lv;return nextQ()}
+  if(el=T('[data-k]'))return key(el.dataset.k);
+  if(T('[data-check]'))return check();
+  if(T('[data-next]'))return nextQ();
+  if(el=T('[data-cmp]')){if(S.view==='exam'){S.a[S.i]=el.dataset.cmp;return draw()}if(S.done)return;S.v=el.dataset.cmp;S.done=true;S.total++;if(right(S.q,S.v)){S.ok++;S.streak++}else S.streak=0;return draw()}
+  if(T('[data-prev]')){if(S.i>0){S.i--;draw()}return}
+  if(T('[data-fwd]')){if(S.i<S.qs.length-1)S.i++;else S.view='result';return draw()}
+});
+addEventListener('keydown',e=>{
+  if(e.target.closest&&e.target.closest('summary'))return;
+  if(/^[0-9]$/.test(e.key))key(e.key);else if(e.key==='-')key('s');else if(e.key==='Backspace')key('b');
+  else if(e.key==='Enter'&&e.target.tagName!=='BUTTON'){if(S.view==='topic')S.done?nextQ():check()}
+});
+home();
+</script>
+</body>
+</html>
