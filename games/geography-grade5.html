@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>יוצאים מן המפה: הכנה למבחן</title>
+<meta name="claude:search" content="עמוד הכנה למבחן בגאוגרפיה לכיתה ה׳ בעברית, על הפרק מפות של פעם ומפות של ימינו. יש בו סיכום קצר של החומר ושמונה שלבי תרגול: השלמת משפטים, נכון או לא נכון, מיון בין מפה עתיקה למפה של ימינו, מושגים והגדרות, שימושים של מפות, סידור חמשת שלבי הכנת המפה, שאלות פתוחות עם תשובה לדוגמה ומבחן מסכם. בכל שלב אפשר לזכות בעד שלושה כוכבים.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500;700&display=swap">
+<style>
+/* Layout: a map sheet. Sea-coloured ground, one column, white "land" cards; teal ink, one orange map-pin accent. */
+:root{
+  --bg:#e4f2f1; --card:#ffffff; --ink:#0f3440; --muted:#4b6a72; --line:#bfdcd9; --sea:#0f6e78; --soft:#d5ecea;
+  --pin:#c2500a; --star:#e09a00; --good:#177245; --good-bg:#dcf5e6; --bad:#b3261e; --bad-bg:#fde4e1;
+  --display:"Fredoka","Rubik","Arial Hebrew",Arial,sans-serif;
+  --body:"Rubik","Arial Hebrew","Noto Sans Hebrew",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#081c21; --card:#10292f; --ink:#e6f4f3; --muted:#9bbcc0; --line:#24484f; --sea:#5fd0d6; --soft:#173840;
+  --pin:#ff9a52; --star:#ffc93c; --good:#5fd39a; --good-bg:#123425; --bad:#ff9a90; --bad-bg:#3d1a17; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#081c21; --card:#10292f; --ink:#e6f4f3; --muted:#9bbcc0; --line:#24484f; --sea:#5fd0d6; --soft:#173840;
+  --pin:#ff9a52; --star:#ffc93c; --good:#5fd39a; --good-bg:#123425; --bad:#ff9a90; --bad-bg:#3d1a17; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55}
+.page{max-width:720px;margin:0 auto;padding-block:24px 64px;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(28px,6.4vw,40px);color:var(--sea)} h2{font-size:24px;color:var(--sea)} h3{font-size:19px}
+p{margin:0} .muted{color:var(--muted)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pin);outline-offset:2px}
+[hidden]{display:none!important}
+#app,#learn{display:flex;flex-direction:column;gap:16px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+
+.hometop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.total{font-family:var(--display);font-weight:700;font-size:26px;font-variant-numeric:tabular-nums}
+.total b,.st b,.bigstars b{color:var(--star)}
+.stages{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.stage{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 8px 10px;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;text-align:center}
+.stage:hover{border-color:var(--sea)}
+.num{display:grid;place-items:center;width:38px;height:38px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pin);color:var(--card);font-family:var(--display);font-weight:700;font-size:19px;margin-bottom:4px}
+.num i{font-style:normal;transform:rotate(45deg)}
+.sn{font-weight:700;line-height:1.25}
+.stage small{color:var(--muted);font-size:14px}
+.st{font-size:21px;letter-spacing:2px;color:var(--line)}
+
+.card ul,.card ol{margin:0;padding-inline-start:22px;display:flex;flex-direction:column;gap:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16.5px}
+th,td{text-align:start;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--sea);white-space:nowrap}
+
+.bar{display:flex;align-items:center;gap:12px}
+.back{background:none;border:0;padding:4px 0;color:var(--sea);font-weight:700;white-space:nowrap}
+.prog{flex:1;height:10px;border-radius:99px;background:var(--soft);overflow:hidden;direction:ltr}
+.prog i{display:block;height:100%;background:var(--sea);border-radius:99px;transition:width .3s}
+.cnt{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kicker{color:var(--muted);font-weight:500}
+.qtext{font-size:22px;font-weight:500}
+.qtext u{text-decoration:none;display:inline-block;min-width:74px;border-bottom:3px solid var(--pin)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.opt{text-align:start;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:11px 14px;font-weight:500;min-width:0}
+.opt:hover:not(:disabled){border-color:var(--sea)}
+.opt:disabled{cursor:default;color:var(--ink)}
+.opt.right{background:var(--good-bg);border-color:var(--good);font-weight:700}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.fb{border-radius:12px;padding:12px 14px;font-weight:500}
+.fb.ok{background:var(--good-bg)} .fb.no{background:var(--bad-bg)}
+.fb b{display:block}
+.fb.ok b{color:var(--good)} .fb.no b{color:var(--bad)}
+.go{background:var(--sea);color:var(--card);border:0;border-radius:12px;padding:11px 26px;font-weight:700;font-size:19px;align-self:center}
+.go.alt{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.steps{display:flex;flex-direction:column;gap:8px}
+.step{display:flex;gap:12px;align-items:center;text-align:start;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.step .b{flex:none;width:34px;height:34px;border-radius:50%;border:2px dashed var(--muted);display:grid;place-items:center;font-family:var(--display);font-weight:700}
+.step.done{background:var(--good-bg);border-color:var(--good)}
+.step.done .b{border:0;background:var(--good);color:var(--card)}
+.step.no{animation:shake .35s;border-color:var(--bad)}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.step.no{animation:none}}
+details{background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 16px}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:8px}
+.end{align-items:center;text-align:center}
+.bigstars{font-size:56px;letter-spacing:6px;color:var(--line);line-height:1}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>יוצאים מן המפה</h1>
+    <p class="muted">הכנה למבחן בגאוגרפיה, כיתה ה׳. פרק ראשון: מפות של פעם ומפות של ימינו.</p>
+  </header>
+  <main id="app"></main>
+
+  <section id="learn">
+    <h2>הסיכום: מה צריך לדעת?</h2>
+    <div class="card"><h3>מהי מפה?</h3>
+      <p>מפה היא <b>ציור מוקטן של שטח, כפי שהוא נראה מלמעלה</b>. במפה רואים מקומות ופרטי נוף כמו ערים, כבישים, הרים, נהרות וימים.</p></div>
+    <div class="card"><h3>בשביל מה משתמשים במפות?</h3><ul>
+      <li><b>ניווט:</b> למצוא את הדרך ממקום למקום. למשל: איך מגיעים ממסלול הטיול לחניון.</li>
+      <li><b>מציאת מקום:</b> לדעת איפה נמצא מקום. למשל: איפה נמצאת העיר אילת.</li>
+      <li><b>הפקת מידע:</b> ללמוד מהמפה דברים על השטח. למשל: איפה יש הרים, נהרות ויערות.</li>
+      <li><b>תכנון:</b> לתכנן טיול, סיור או דרך חדשה.</li>
+      <li><b>תקשורת בין אנשים:</b> להסביר למישהו אחר איך מגיעים למקום.</li></ul></div>
+    <div class="card"><h3>מפות עתיקות (של פעם)</h3><ul>
+      <li>לפני אלפי שנים ציירו מפות על לוחות חרס, עור, פפירוס, בדים ואפילו <b>פסיפס</b> (תמונה מאבנים קטנות).</li>
+      <li>את המפות ציירו <b>ביד</b>, ולכן היו מעט עותקים מכל מפה.</li>
+      <li>המפות היו <b>פחות מדויקות</b>: לא היו מטוסים, לוויינים או כלי מדידה מתקדמים. ציירו לפי מה שמטיילים וסוחרים סיפרו.</li>
+      <li>על המפות הופיעו ציורים וקישוטים: ספינות, מלכים, בעלי חיים ואפילו מפלצות ים דמיוניות.</li>
+      <li><b>מגלי ארצות</b> יצאו למסעות בים וביבשה. אחרי המסעות שלהם הוסיפו למפות ארצות, איים וחופים חדשים.</li>
+      <li><b>המצאת הדפוס</b> (לפני כ-570 שנה) אפשרה להדפיס הרבה עותקים של אותה מפה, וכך מפות הגיעו לאנשים רבים.</li></ul></div>
+    <div class="card"><h3>מפות של ימינו</h3><ul>
+      <li>מפות היום <b>מדויקות מאוד</b>.</li>
+      <li>מכינים אותן בעזרת <b>תצלומי אוויר</b> (מצולמים מלמעלה, ממטוס או מרחפן) ו<b>תצלומי לוויין</b> (מצולמים מהחלל).</li>
+      <li>משתמשים במחשבים ובכלי מדידה מתקדמים.</li>
+      <li>המפות מופיעות על נייר, אבל גם במחשב, בטלפון ובאפליקציות ניווט.</li>
+      <li>במקום ציורים דמיוניים יש <b>סימנים ברורים ומוסכמים</b> שכולם מבינים.</li></ul></div>
+    <div class="card"><h3>מושגי יסוד</h3><ul>
+      <li><b>קרטוגרפיה:</b> התחום והמקצוע שעוסק בהכנת מפות.</li>
+      <li><b>קרטוגרף:</b> אדם שמכין מפות.</li></ul></div>
+    <div class="card"><h3>איך מכינים מפה היום? חמישה שלבים</h3><ol>
+      <li><b>איסוף מידע:</b> אוספים נתונים מהשטח, בעיקר בעזרת תצלומי אוויר ותמונות לוויין.</li>
+      <li><b>פענוח תצלומי האוויר:</b> מזהים ומבינים את הפרטים שבצילומים (כבישים, מבנים, נחלים, יערות).</li>
+      <li><b>סימון פרטי הנוף:</b> מעבירים את הנתונים לסימנים מוסכמים, קווים, צבעים ומקרא.</li>
+      <li><b>עיצוב המפה:</b> מארגנים ומעצבים את המפה באופן ברור וקריא, כולל כותרת וכיוונים.</li>
+      <li><b>הדפסה והפצה:</b> מדפיסים על נייר או באטלסים, וגם מפיצים באופן דיגיטלי.</li></ol></div>
+    <div class="card"><h3>טבלת סיכום</h3><div class="scroll"><table>
+      <tr><th>מאפיין</th><th>מפות עתיקות</th><th>מפות של ימינו</th></tr>
+      <tr><td><b>חומר</b></td><td>חרס, עור, פפירוס, פסיפס, חריטה על עץ</td><td>נייר, מסך מחשב וטלפון</td></tr>
+      <tr><td><b>איך הכינו</b></td><td>ציור ביד, לפי סיפורי מסעות</td><td>תצלומי אוויר ולוויין, מחשב, מדידות</td></tr>
+      <tr><td><b>דיוק</b></td><td>פחות מדויקות</td><td>מדויקות מאוד</td></tr>
+      <tr><td><b>מה רואים</b></td><td>ציורים וקישוטים, גם דמיוניים</td><td>סימנים ברורים ומוסכמים</td></tr>
+      <tr><td><b>כמות</b></td><td>מעט (עד המצאת הדפוס)</td><td>המון, וגם באינטרנט</td></tr>
+    </table></div></div>
+  </section>
+</div>
+
+<script>
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pickN=(a,n)=>shuffle(a).slice(0,n);
+const $=id=>document.getElementById(id),app=$('app'),learn=$('learn');
+
+/* ---------- the material ---------- */
+const BANK=[
+ ['אדם שמכין מפות נקרא ___.','קרטוגרף'],
+ ['בעבר ציירו את המפות ___, ולכן היו מעט עותקים.','ביד'],
+ ['המצאת ___ עזרה להפיץ מפות לאנשים רבים.','הדפוס'],
+ ['תצלום ___ מצולם מהחלל.','לוויין'],
+ ['מציאת הדרך ממקום למקום נקראת ___.','ניווט'],
+ ['התחום שעוסק בהכנת מפות נקרא ___.','קרטוגרפיה'],
+ ['תמונה שעשויה מאבנים קטנות נקראת ___.','פסיפס'],
+ ['תצלום ___ מצולם מלמעלה, ממטוס או מרחפן.','אוויר'],
+ ['מפה היא ציור ___ של שטח, כפי שהוא נראה מלמעלה.','מוקטן'],
+ ['במפות של ימינו יש ___ ברורים ומוסכמים שכולם מבינים.','סימנים']
+];
+const TF=[
+ ['במפות של פעם היו לפעמים ציורים של מפלצות ים.',true,'על מפות עתיקות הופיעו ציורים וקישוטים, גם דמיוניים.'],
+ ['מפות של ימינו מופיעות רק על נייר.',false,'הן מופיעות גם במחשב, בטלפון ובאפליקציות ניווט.'],
+ ['קרטוגרפיה היא התחום שעוסק בהכנת מפות.',true,'ומי שמכין מפות נקרא קרטוגרף.'],
+ ['מגלי הארצות לא השפיעו על המפות.',false,'אחרי המסעות שלהם הוסיפו למפות ארצות, איים וחופים חדשים.'],
+ ['הדפוס הומצא לפני כ-570 שנה.',true,'בזכות הדפוס אפשר היה להדפיס הרבה עותקים של אותה מפה.'],
+ ['מפות עתיקות היו מדויקות יותר ממפות של ימינו.',false,'מפות עתיקות היו פחות מדויקות, כי לא היו מטוסים, לוויינים או כלי מדידה מתקדמים.'],
+ ['את המפות העתיקות ציירו ביד.',true,'ולכן היו מעט עותקים מכל מפה.'],
+ ['מפה מראה את השטח כפי שהוא נראה מהצד.',false,'מפה מראה את השטח כפי שהוא נראה מלמעלה.'],
+ ['תצלום אוויר מצולם ממטוס או מרחפן.',true,'תצלום לוויין, לעומתו, מצולם מהחלל.'],
+ ['קרטוגרף הוא אדם שיוצא למסעות ומגלה ארצות.',false,'קרטוגרף הוא אדם שמכין מפות.']
+];
+const SORT=[
+ ['מדויקת מאוד.',1],['מכינים אותה בעזרת תצלומי לוויין.',1],['יש בה ציורים דמיוניים.',0],['ציירו אותה לפי סיפורי סוחרים ומטיילים.',0],
+ ['אפשר לראות אותה באפליקציה בטלפון.',1],['מצוירת על עור או חרס.',0],['היו ממנה רק מעט עותקים.',0],['יש בה סימנים ברורים ומוסכמים.',1],
+ ['ציירו אותה ביד.',0],['מכינים אותה בעזרת מחשב וכלי מדידה מתקדמים.',1],['עשויה מפסיפס.',0],['יש ממנה המון עותקים, וגם באינטרנט.',1]
+];
+const TERMS=[
+ ['מפה','ציור מוקטן של שטח, כפי שהוא נראה מלמעלה'],
+ ['קרטוגרפיה','התחום והמקצוע שעוסקים בהכנת מפות'],
+ ['ניווט','פעולות למציאת הדרך ממקום אחד למקום אחר'],
+ ['תצלום אוויר (תצ״א)','צילום של פני הקרקע מלמעלה, ממטוס או מרחפן'],
+ ['תמונת לוויין','תמונה של פני הקרקע שנוצרת בעזרת לוויינים בחלל'],
+ ['קרטוגרף','אדם שמכין מפות'],
+ ['פסיפס','תמונה שעשויה מאבנים קטנות']
+];
+const USE_NAMES=['ניווט','מציאת מקום','הפקת מידע','תכנון','תקשורת בין אנשים'];
+const USES=[
+ ['רוצים למצוא את הדרך ממסלול הטיול אל החניון.',0],['רוצים לדעת איפה נמצאת העיר אילת.',1],['רוצים ללמוד מהמפה איפה יש הרים, נהרות ויערות.',2],
+ ['רוצים להכין מראש מסלול לטיול המשפחתי.',3],['רוצים להסביר לחבר איך מגיעים לבית שלנו.',4],
+ ['נוסעים לבית של סבתא בעזרת אפליקציה שמראה לאן לפנות.',0],['בודקים במפה אילו ערים נמצאות ליד הים.',2],['מחפשים במפה איפה נמצאת ירושלים.',1]
+];
+const STEPS=[
+ ['איסוף מידע','אוספים נתונים מהשטח בעזרת תצלומי אוויר ותמונות לוויין.'],
+ ['פענוח תצלומי האוויר','מזהים ומבינים את הפרטים שבצילומים: כבישים, מבנים, נחלים ויערות.'],
+ ['סימון פרטי הנוף','מעבירים את הנתונים לסימנים מוסכמים, קווים, צבעים ומקרא.'],
+ ['עיצוב המפה','מארגנים ומעצבים את המפה באופן ברור וקריא, כולל כותרת וכיוונים.'],
+ ['הדפסה והפצה','מדפיסים על נייר או באטלסים, וגם מפיצים באופן דיגיטלי.']
+];
+const OPEN=[
+ ['כתבו שני שימושים של מפות, ודוגמה לכל אחד.','למשל: ניווט, למצוא את הדרך ממסלול הטיול לחניון. מציאת מקום, לדעת איפה נמצאת העיר אילת. אפשר גם: הפקת מידע (איפה יש הרים ונהרות), תכנון (לתכנן טיול) ותקשורת בין אנשים (להסביר למישהו איך מגיעים).'],
+ ['מה ההבדל בין תצלום אוויר לתצלום לוויין?','תצלום אוויר מצולם מלמעלה, ממטוס או מרחפן. תצלום לוויין מצולם מהחלל, בעזרת לוויין.'],
+ ['למה המפות של פעם היו פחות מדויקות מהמפות של היום?','כי פעם לא היו מטוסים, לוויינים או כלי מדידה מתקדמים. את המפות ציירו ביד, לפי מה שמטיילים וסוחרים סיפרו. היום מכינים מפות בעזרת תצלומי אוויר ולוויין, מחשבים ומדידות מדויקות.'],
+ ['מה השתנה בזכות המצאת הדפוס?','לפני הדפוס ציירו כל מפה ביד, ולכן היו מעט עותקים. הדפוס, שהומצא לפני כ-570 שנה, אפשר להדפיס הרבה עותקים של אותה מפה, וכך מפות הגיעו לאנשים רבים.'],
+ ['איך מגלי הארצות השפיעו על המפות?','מגלי הארצות יצאו למסעות בים וביבשה. אחרי המסעות שלהם הוסיפו למפות ארצות, איים וחופים חדשים.'],
+ ['מהי מפה?','מפה היא ציור מוקטן של שטח, כפי שהוא נראה מלמעלה. רואים בה מקומות ופרטי נוף כמו ערים, כבישים, הרים, נהרות וימים.']
+];
+
+/* ---------- question builders: {kick, q, opts, ans, ex} ---------- */
+const qBank=()=>BANK.map(([s,w])=>{const opts=shuffle([w].concat(pickN(BANK.map(b=>b[1]).filter(x=>x!==w),3)));
+  return {kick:'השלימו את המשפט',q:s.replace('___','<u>&nbsp;</u>'),opts,ans:opts.indexOf(w),ex:s.replace('___','<b style="display:inline">'+w+'</b>')}});
+const qTF=()=>TF.map(([s,t,ex])=>({kick:'נכון או לא נכון?',q:s,opts:['נכון','לא נכון'],ans:t?0:1,ex}));
+const qSort=()=>SORT.map(([s,k])=>({kick:'על איזו מפה מדובר?',q:s,opts:['מפה עתיקה (של פעם)','מפה של ימינו'],ans:k,ex:k?'זה מתאים למפות של ימינו.':'זה מתאים למפות עתיקות.'}));
+const qTerms=()=>TERMS.map(([t,d])=>{const opts=shuffle([d].concat(pickN(TERMS.map(x=>x[1]).filter(x=>x!==d),3)));
+  return {kick:'מה ההגדרה של המושג?',q:t,opts,ans:opts.indexOf(d),ex:t+': '+d+'.'}});
+const qUses=()=>USES.map(([s,k])=>({kick:'איזה שימוש במפה מתאים כאן?',q:s,opts:USE_NAMES,ans:k,ex:'השימוש המתאים: '+USE_NAMES[k]+'.'}));
+const STAGES=[
+ {id:'bank',name:'משלימים משפטים',sub:'מחסן מילים',make:()=>shuffle(qBank())},
+ {id:'tf',name:'נכון או לא נכון',sub:'10 משפטים',make:()=>shuffle(qTF())},
+ {id:'sort',name:'עתיקה או של ימינו?',sub:'ממיינים משפטים',make:()=>shuffle(qSort())},
+ {id:'terms',name:'מושגים והגדרות',sub:'מתאימים הגדרה',make:()=>shuffle(qTerms())},
+ {id:'uses',name:'בשביל מה צריך מפה?',sub:'חמישה שימושים',make:()=>shuffle(qUses())},
+ {id:'order',name:'חמשת השלבים',sub:'מסדרים לפי הסדר',special:'order'},
+ {id:'open',name:'שאלות פתוחות',sub:'עם תשובה לדוגמה',special:'open'},
+ {id:'final',name:'המבחן הגדול',sub:'15 שאלות מכל החומר',make:()=>shuffle(pickN(qBank(),4).concat(pickN(qTF(),4),pickN(qSort(),3),pickN(qTerms(),2),pickN(qUses(),2)))}
+];
+
+/* ---------- saved stars (this device only) ---------- */
+let best={};try{best=JSON.parse(localStorage.getItem('geo5-stars')||'{}')||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('geo5-stars',JSON.stringify(best))}catch(e){}};
+const starStr=n=>`<b>${'★'.repeat(n)}</b>${'★'.repeat(3-n)}`;
+let ac;function beep(k){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  (k===1?[660,880]:k===2?[523,659,784,1047]:[190]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;
+    o.type=k?'sine':'triangle';o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.2);o.start(t);o.stop(t+.22)})}catch(e){}}
+
+/* ---------- screens ---------- */
+let S={view:'home'};
+const bar=(pct,right)=>`<div class="bar"><button type="button" class="back" data-home>→ לכל השלבים</button><span class="prog"><i style="width:${pct}%"></i></span><span class="cnt">${right}</span></div>`;
+function home(){S={view:'home'};learn.hidden=false;
+  const scored=STAGES.filter(s=>s.special!=='open'),tot=scored.reduce((a,s)=>a+(best[s.id]||0),0);
+  app.innerHTML=`<div class="hometop"><p class="total"><b>★</b> ${tot} / ${scored.length*3}</p><p class="muted">קוראים את הסיכום למטה, ואז מתרגלים.</p></div>
+  <div class="stages">${STAGES.map((s,i)=>`<button type="button" class="stage" data-stage="${i}"><span class="num"><i>${i+1}</i></span><span class="sn">${s.name}</span><small>${s.sub}</small>${s.special==='open'?'':`<span class="st">${starStr(best[s.id]||0)}</span>`}</button>`).join('')}</div>`}
+function start(i){learn.hidden=true;const st=STAGES[i];window.scrollTo({top:0});
+  if(st.special==='open'){S={view:'open',i};return draw()}
+  if(st.special==='order'){S={view:'order',i,round:0,miss:0};return newRound()}
+  S={view:'quiz',i,qs:st.make(),n:0,ok:0,pick:null};draw()}
+function newRound(){S.items=shuffle(STEPS.map((s,k)=>k));S.next=0;S.bad=null;draw()}
+function finish(stars,line){const st=STAGES[S.i];best[st.id]=Math.max(best[st.id]||0,stars);save();beep(2);
+  const i=S.i;S={view:'end',i};
+  app.innerHTML=`<div class="card end"><h2>${stars===3?'מושלם!':stars===2?'כל הכבוד!':'יפה! עוד סיבוב ויהיו יותר כוכבים'}</h2><p class="bigstars">${starStr(stars)}</p><p class="muted">${line}</p>
+  <div class="row">${i<STAGES.length-1?'<button type="button" class="go" data-nextstage>השלב הבא</button>':''}<button type="button" class="go alt" data-again>שוב</button><button type="button" class="go alt" data-home>לכל השלבים</button></div></div>`}
+function draw(){
+  if(S.view==='quiz'){const q=S.qs[S.n],done=S.pick!==null,ok=done&&S.pick===q.ans;
+    app.innerHTML=bar(S.n/S.qs.length*100,`${S.n+1} / ${S.qs.length}`)+`<div class="card"><p class="kicker">${q.kick}</p><p class="qtext">${q.q}</p>
+    <div class="opts">${q.opts.map((o,k)=>`<button type="button" class="opt${done&&k===q.ans?' right':''}${done&&k===S.pick&&!ok?' wrong':''}" data-opt="${k}"${done?' disabled':''}>${o}</button>`).join('')}</div>
+    ${done?`<div class="fb ${ok?'ok':'no'}" aria-live="polite"><b>${ok?'נכון!':'לא מדויק.'}</b>${q.ex}</div><button type="button" class="go" data-next>${S.n===S.qs.length-1?'סיום':'הבא'}</button>`:''}</div>`;
+  }else if(S.view==='order'){const full=S.round===0,all=S.next===5;
+    app.innerHTML=bar((S.round*5+S.next)/10*100,`סיבוב ${S.round+1} / 2`)+`<div class="card"><p class="kicker">איך מכינים מפה היום?</p><p class="qtext">לחצו על השלבים לפי הסדר הנכון, מהראשון עד האחרון.</p>
+    <div class="steps">${S.items.map(k=>{const d=k<S.next;return `<button type="button" class="step${d?' done':''}${S.bad===k?' no':''}" data-step="${k}"${d?' disabled':''}><span class="b">${d?k+1:''}</span><span><b>${STEPS[k][0]}</b>${full?'<br><span class="muted">'+STEPS[k][1]+'</span>':''}</span></button>`}).join('')}</div>
+    ${all?`<div class="fb ok" aria-live="polite"><b>הסדר נכון!</b>${STEPS.map((s,k)=>(k+1)+'. '+s[0]).join(' · ')}</div><button type="button" class="go" data-round>${S.round===0?'עוד סיבוב, בלי ההסברים':'סיום'}</button>`:`<p class="fb${S.bad!==null?' no':''}" aria-live="polite">${S.bad!==null?'זה עוד לא השלב הבא. נסו שלב אחר.':''}</p>`}</div>`;
+  }else if(S.view==='open'){
+    app.innerHTML=bar(100,'')+`<div class="card"><p class="kicker">שאלות פתוחות</p><p class="qtext">ענו בעל פה או במחברת, ורק אחר כך פתחו את התשובה לדוגמה.</p>
+    ${OPEN.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
+    <button type="button" class="go" data-nextstage>השלב הבא</button></div>`;
+  }
+}
+app.addEventListener('click',e=>{const T=s=>e.target.closest(s);let el;
+  if(T('[data-home]'))return home();
+  if(el=T('[data-stage]'))return start(+el.dataset.stage);
+  if(T('[data-again]'))return start(S.i);
+  if(T('[data-nextstage]'))return start(S.i+1);
+  if(el=T('[data-opt]')){if(S.view!=='quiz'||S.pick!==null)return;S.pick=+el.dataset.opt;if(S.pick===S.qs[S.n].ans){S.ok++;beep(1)}else beep(0);return draw()}
+  if(T('[data-next]')){if(S.n<S.qs.length-1){S.n++;S.pick=null;return draw()}const r=S.ok/S.qs.length;return finish(r>=.9?3:r>=.6?2:1,`${S.ok} תשובות נכונות מתוך ${S.qs.length}`)}
+  if(el=T('[data-step]')){if(S.view!=='order')return;const k=+el.dataset.step;if(k===S.next){S.next++;S.bad=null;beep(1)}else{S.bad=k;S.miss++;beep(0)}return draw()}
+  if(T('[data-round]')){if(S.round===0){S.round=1;return newRound()}return finish(S.miss<=1?3:S.miss<=4?2:1,S.miss?`${S.miss} טעויות בסידור`:'בלי אף טעות')}
+});
+home();
+</script>
+</body>
+</html>
