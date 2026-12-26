@@ -7,7 +7,7 @@
     "currentRoundNumber": 8,
     "currentRoundName": "מחזור 7"
   },
-  "fetchedAt": "2026-12-26T19:13:31.867Z",
+  "fetchedAt": "2026-12-26T22:54:48.580Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -303,16 +303,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": 3
       }
@@ -434,14 +434,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -453,16 +453,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": 3
       }
@@ -484,16 +484,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": 8
       },
@@ -534,16 +534,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": 5
       },
@@ -684,14 +684,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -784,16 +784,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": 18
       },
@@ -853,16 +853,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": 2
       }
@@ -884,16 +884,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": 6
       },
@@ -1053,16 +1053,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": 4
       }
@@ -1103,14 +1103,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -1184,16 +1184,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": 7
       },
@@ -1234,16 +1234,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": 3
       },
@@ -1303,14 +1303,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -1453,16 +1453,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": 7
       }
@@ -1553,16 +1553,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": 2
       }
@@ -1734,16 +1734,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": 6
       },
@@ -1934,16 +1934,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": 2
       },
@@ -1953,14 +1953,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -1984,16 +1984,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": 9
       },
@@ -2271,7 +2271,7 @@
       "id": "6acc33539878872a963a07e4",
       "provider_id": -1,
       "date": "2026-12-26T16:30:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 8",
         "number": 8,
@@ -2284,18 +2284,18 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
-        "goals": -1
+        "goals": 3
       },
       "away": {
         "id": "68d612211b7b720e58adef8b",
@@ -2303,25 +2303,25 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
-        "goals": -1
+        "goals": 1
       }
     },
     {
       "id": "6acc33539878872a963a07e1",
       "provider_id": -1,
       "date": "2026-12-26T17:30:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 8",
         "number": 8,
@@ -2334,18 +2334,18 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
-        "goals": -1
+        "goals": 0
       },
       "away": {
         "id": "68e09e961b7b720e58c00498",
@@ -2353,18 +2353,18 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
-        "goals": -1
+        "goals": 0
       }
     },
     {
@@ -2403,16 +2403,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -2434,14 +2434,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -2603,16 +2603,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -2884,14 +2884,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -2934,16 +2934,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -2953,16 +2953,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -3003,16 +3003,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -3234,16 +3234,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -3284,16 +3284,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -3353,16 +3353,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -3403,14 +3403,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -3534,14 +3534,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -3584,16 +3584,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -3703,16 +3703,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -3753,16 +3753,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -3884,16 +3884,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -3934,16 +3934,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -4103,16 +4103,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -4153,14 +4153,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -4184,14 +4184,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -4234,16 +4234,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -4453,16 +4453,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -4503,16 +4503,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -4553,16 +4553,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -4584,16 +4584,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -4853,16 +4853,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -4884,14 +4884,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -5184,16 +5184,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -5203,16 +5203,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -5234,16 +5234,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -5284,16 +5284,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -5484,16 +5484,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -5503,14 +5503,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -5603,16 +5603,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -5634,14 +5634,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -5853,16 +5853,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -5903,16 +5903,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -5934,16 +5934,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -6103,14 +6103,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -6153,16 +6153,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -6253,16 +6253,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -6334,16 +6334,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -6384,14 +6384,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -6503,16 +6503,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -6553,16 +6553,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -6734,16 +6734,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -6784,16 +6784,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -6853,14 +6853,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -6884,16 +6884,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -7084,16 +7084,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -7134,14 +7134,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -7203,16 +7203,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -7484,14 +7484,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -7503,16 +7503,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -7553,16 +7553,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -7834,16 +7834,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -7853,16 +7853,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -7884,14 +7884,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -7903,16 +7903,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -8153,14 +8153,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -8184,16 +8184,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -8203,16 +8203,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -8234,16 +8234,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -8503,16 +8503,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -8553,16 +8553,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -8584,16 +8584,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -8634,14 +8634,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -8803,14 +8803,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -8853,16 +8853,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -8934,16 +8934,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -8984,16 +8984,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -9153,16 +9153,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -9203,16 +9203,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -9334,16 +9334,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -9384,14 +9384,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -9453,14 +9453,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -9503,16 +9503,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       }
@@ -9684,16 +9684,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -9734,16 +9734,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -9784,16 +9784,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       },
@@ -9853,16 +9853,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       }
@@ -10084,16 +10084,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 0,
           "goals": {
             "for": 40,
             "against": 3,
             "difference": 37
           },
-          "points": 15
+          "points": 16
         },
         "goals": -1
       },
@@ -10153,14 +10153,14 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "goals": {
-            "for": 14,
-            "against": 16,
-            "difference": -2
+            "for": 15,
+            "against": 19,
+            "difference": -4
           },
           "points": 5
         },
@@ -10434,16 +10434,16 @@
         "name": "בית\"ר נהריה 2 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "draws": 0,
           "losses": 1,
           "goals": {
-            "for": 27,
-            "against": 6,
-            "difference": 21
+            "for": 30,
+            "against": 7,
+            "difference": 23
           },
-          "points": 12
+          "points": 15
         },
         "goals": -1
       },
@@ -10453,16 +10453,16 @@
         "name": "ה.מטה אשר 3 \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
           "goals": {
             "for": 18,
             "against": 8,
             "difference": 10
           },
-          "points": 10
+          "points": 11
         },
         "goals": -1
       }
@@ -10497,6 +10497,19 @@
     },
     {
       "rank": 3,
+      "provider_id": 4829,
+      "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+      "games": 6,
+      "wins": 5,
+      "draws": 1,
+      "losses": 0,
+      "gf": 40,
+      "ga": 3,
+      "gd": 37,
+      "points": 16
+    },
+    {
+      "rank": 4,
       "provider_id": 4389,
       "name": "מ.כ. הפועל רמת ישי ",
       "games": 5,
@@ -10509,43 +10522,30 @@
       "points": 15
     },
     {
-      "rank": 4,
-      "provider_id": 4829,
-      "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
-      "games": 5,
-      "wins": 5,
-      "draws": 0,
-      "losses": 0,
-      "gf": 40,
-      "ga": 3,
-      "gd": 37,
-      "points": 15
-    },
-    {
       "rank": 5,
       "provider_id": 5718,
       "name": "בית\"ר נהריה 2 \"צו פיוס\"",
-      "games": 5,
-      "wins": 4,
+      "games": 6,
+      "wins": 5,
       "draws": 0,
       "losses": 1,
-      "gf": 27,
-      "ga": 6,
-      "gd": 21,
-      "points": 12
+      "gf": 30,
+      "ga": 7,
+      "gd": 23,
+      "points": 15
     },
     {
       "rank": 6,
       "provider_id": 7709,
       "name": "ה.מטה אשר 3 \"צו פיוס\"",
-      "games": 5,
+      "games": 6,
       "wins": 3,
-      "draws": 1,
+      "draws": 2,
       "losses": 1,
       "gf": 18,
       "ga": 8,
       "gd": 10,
-      "points": 10
+      "points": 11
     },
     {
       "rank": 7,
@@ -10590,13 +10590,13 @@
       "rank": 10,
       "provider_id": 7917,
       "name": "מכבי נווה שאנן 2",
-      "games": 5,
+      "games": 6,
       "wins": 1,
       "draws": 2,
-      "losses": 2,
-      "gf": 14,
-      "ga": 16,
-      "gd": -2,
+      "losses": 3,
+      "gf": 15,
+      "ga": 19,
+      "gd": -4,
       "points": 5
     },
     {
