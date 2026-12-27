@@ -4,10 +4,10 @@
     "name": "ליגת ילדים ג מפרץ",
     "league_id_param": 1276,
     "season_id": null,
-    "currentRoundNumber": 8,
-    "currentRoundName": "מחזור 7"
+    "currentRoundNumber": 9,
+    "currentRoundName": "מחזור 8"
   },
-  "fetchedAt": "2026-12-26T22:54:48.580Z",
+  "fetchedAt": "2026-12-27T02:07:35.154Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
