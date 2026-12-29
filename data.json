@@ -7,7 +7,7 @@
     "currentRoundNumber": 6,
     "currentRoundName": "מחזור 5"
   },
-  "fetchedAt": "2026-12-29T16:55:44.397Z",
+  "fetchedAt": "2026-12-29T22:32:14.009Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -203,14 +203,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -453,16 +453,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": 3
       }
@@ -734,14 +734,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -784,16 +784,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": 18
       },
@@ -1053,16 +1053,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": 4
       }
@@ -1084,14 +1084,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -1684,14 +1684,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -1734,16 +1734,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": 6
       },
@@ -1853,14 +1853,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -1984,16 +1984,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": 9
       },
@@ -2353,16 +2353,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": 0
       }
@@ -2521,7 +2521,7 @@
       "id": "6acc33539878872a963a07be",
       "provider_id": -1,
       "date": "2026-12-29T16:45:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 5",
         "number": 5,
@@ -2534,18 +2534,18 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
-        "goals": -1
+        "goals": 2
       },
       "away": {
         "id": "68e09e961b7b720e58c00498",
@@ -2553,18 +2553,18 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
-        "goals": -1
+        "goals": 3
       }
     },
     {
@@ -2803,14 +2803,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -3034,16 +3034,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -3134,14 +3134,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -3253,14 +3253,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -3403,16 +3403,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -3584,16 +3584,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -3734,14 +3734,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -3953,14 +3953,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -4103,16 +4103,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -4234,16 +4234,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -4384,14 +4384,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -4703,14 +4703,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -4853,16 +4853,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -5034,14 +5034,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -5434,14 +5434,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -5484,16 +5484,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -5603,16 +5603,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -5703,14 +5703,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -6153,16 +6153,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -6334,16 +6334,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -6403,14 +6403,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -6884,16 +6884,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -6903,14 +6903,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -7053,14 +7053,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -7084,16 +7084,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -7553,16 +7553,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -7634,14 +7634,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -7684,14 +7684,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -7834,16 +7834,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -8203,16 +8203,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -8353,14 +8353,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -8434,14 +8434,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -8584,16 +8584,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -8853,16 +8853,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -9003,14 +9003,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -9184,14 +9184,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -9334,16 +9334,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -9503,16 +9503,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       }
@@ -9653,14 +9653,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -9934,14 +9934,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -10084,16 +10084,16 @@
         "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 1,
           "losses": 0,
           "goals": {
-            "for": 40,
-            "against": 3,
-            "difference": 37
+            "for": 43,
+            "against": 5,
+            "difference": 38
           },
-          "points": 16
+          "points": 19
         },
         "goals": -1
       },
@@ -10303,14 +10303,14 @@
         "name": "מ.כ. הפועל רמת ישי ",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 0,
+          "losses": 1,
           "goals": {
-            "for": 61,
-            "against": 4,
-            "difference": 57
+            "for": 63,
+            "against": 7,
+            "difference": 56
           },
           "points": 15
         },
@@ -10471,6 +10471,19 @@
   "standings": [
     {
       "rank": 1,
+      "provider_id": 4829,
+      "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
+      "games": 7,
+      "wins": 6,
+      "draws": 1,
+      "losses": 0,
+      "gf": 43,
+      "ga": 5,
+      "gd": 38,
+      "points": 19
+    },
+    {
+      "rank": 2,
       "provider_id": 8484,
       "name": "מועדון הכדורגל מרום הגליל \"צו פיוס\"",
       "games": 7,
@@ -10483,7 +10496,7 @@
       "points": 18
     },
     {
-      "rank": 2,
+      "rank": 3,
       "provider_id": 7471,
       "name": "מכבי צור שלום ק. ביאליק 2",
       "games": 7,
@@ -10496,29 +10509,16 @@
       "points": 18
     },
     {
-      "rank": 3,
-      "provider_id": 4829,
-      "name": "מ.כ. קרית חיים \"שמשון \"צו פיוס\"",
-      "games": 6,
-      "wins": 5,
-      "draws": 1,
-      "losses": 0,
-      "gf": 40,
-      "ga": 3,
-      "gd": 37,
-      "points": 16
-    },
-    {
       "rank": 4,
       "provider_id": 4389,
       "name": "מ.כ. הפועל רמת ישי ",
-      "games": 5,
+      "games": 6,
       "wins": 5,
       "draws": 0,
-      "losses": 0,
-      "gf": 61,
-      "ga": 4,
-      "gd": 57,
+      "losses": 1,
+      "gf": 63,
+      "ga": 7,
+      "gd": 56,
       "points": 15
     },
     {
