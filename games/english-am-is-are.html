@@ -155,7 +155,23 @@ const STAGES=[
 
 /* ---------- sound and saved stars ---------- */
 const canSpeak='speechSynthesis' in window;
-function say(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.82;speechSynthesis.speak(u)}catch(e){}}
+let voices=[],lastU=null;
+function loadVoices(){try{voices=speechSynthesis.getVoices()||[]}catch(e){}}
+if(canSpeak){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}}
+function sayNote(t){const n=document.getElementById('saynote');if(n)n.textContent=t}
+function say(t){ if(!canSpeak)return;
+  try{
+    const go=()=>{ if(!voices.length)loadVoices();
+      const v=voices.find(x=>/^en[-_]US/i.test(x.lang))||voices.find(x=>/^en[-_]GB/i.test(x.lang))||voices.find(x=>/^en/i.test(x.lang));
+      const u=new SpeechSynthesisUtterance(t);if(v){u.voice=v;u.lang=v.lang}else u.lang='en-US';u.rate=.82;lastU=u;
+      let started=false;u.onstart=()=>{started=true;sayNote('')};
+      u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled')sayNote('ההשמעה לא הצליחה במכשיר הזה.')};
+      try{speechSynthesis.resume()}catch(e){}
+      speechSynthesis.speak(u);
+      setTimeout(()=>{if(lastU===u&&!started&&!speechSynthesis.speaking)sayNote('לא נשמע קול? בדקו שהמכשיר לא על שקט. אם עדיין אין קול, לא מותקן במכשיר הזה קול באנגלית.')},2000)};
+    /* some browsers drop an utterance that is queued right after cancel(), so wait a moment */
+    if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();setTimeout(go,150)}else go();
+  }catch(e){} }
 let ac;function beep(k){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
   (k===1?[660,880]:k===2?[523,659,784,1047]:[190]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;
     o.type=k?'sine':'triangle';o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.2);o.start(t);o.stop(t+.22)})}catch(e){}}
@@ -185,11 +201,11 @@ function draw(){
     ${q.word?`<p class="word">${q.word}</p>`:`<p class="sent">${q.sent}</p>`}
     <div class="opts">${q.opts.map(o=>`<button type="button" class="opt v${vOf(o)}${done&&o===q.ans?' right':''}${done&&o===S.pick&&!ok?' wrong':''}" data-opt="${o}"${done?' disabled':''}>${o}</button>`).join('')}</div>
     ${done?`<div class="fb ${ok?'ok':'no'}" aria-live="polite"><strong>${ok?'נכון!':'לא מדויק.'}</strong><p class="sent">${q.full}</p><p>${q.he}</p><p class="muted">${q.why}</p></div>
-      <div class="row">${canSpeak?`<button type="button" class="say" data-say="${plain(q.full)}">🔊 להשמיע</button>`:''}<button type="button" class="go" data-next>${S.n===S.qs.length-1?'סיום':'הבא'}</button></div>`:''}</div>`;
+      <div class="row">${canSpeak?`<button type="button" class="say" data-say="${plain(q.full)}">🔊 להשמיע</button>`:''}<button type="button" class="go" data-next>${S.n===S.qs.length-1?'סיום':'הבא'}</button></div><p class="muted" id="saynote" aria-live="polite"></p>`:''}</div>`;
   }else if(S.view==='order'){const [full,he]=S.list[S.n],all=S.built.length===S.words.length;
     app.innerHTML=bar(S.n/S.list.length*100,`${S.n+1} / ${S.list.length}`)+`<div class="card board"><p class="kicker">בנו את המשפט באנגלית</p><h2>${he}</h2>
     <div class="slots">${S.built.map(w=>`<span class="tile">${w}</span>`).join('')}</div>
-    ${all?`<div class="fb ok" aria-live="polite"><strong>נכון!</strong><p class="sent">${full}.</p></div><div class="row">${canSpeak?`<button type="button" class="say" data-say="${full}">🔊 להשמיע</button>`:''}<button type="button" class="go" data-nextsent>${S.n===S.list.length-1?'סיום':'הבא'}</button></div>`
+    ${all?`<div class="fb ok" aria-live="polite"><strong>נכון!</strong><p class="sent">${full}.</p></div><div class="row">${canSpeak?`<button type="button" class="say" data-say="${full}">🔊 להשמיע</button>`:''}<button type="button" class="go" data-nextsent>${S.n===S.list.length-1?'סיום':'הבא'}</button></div><p class="muted" id="saynote" aria-live="polite"></p>`
       :`<div class="tiles">${S.tiles.map((t,j)=>`<button type="button" class="tile${t.used?' used':''}${S.bad===j?' no':''}" data-tile="${j}"${t.used?' disabled':''}>${t.w}</button>`).join('')}</div><p class="muted" aria-live="polite">${S.bad!==null?'זו עוד לא המילה הבאה. נסו מילה אחרת.':'לחצו על המילים לפי הסדר.'}</p>`}</div>`;
   }
 }
