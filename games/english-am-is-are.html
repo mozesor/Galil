@@ -154,12 +154,26 @@ const STAGES=[
 ];
 
 /* ---------- sound and saved stars ---------- */
-const canSpeak='speechSynthesis' in window;
+const hasTTS='speechSynthesis' in window,canSpeak=true;
 let voices=[],lastU=null;
 function loadVoices(){try{voices=speechSynthesis.getVoices()||[]}catch(e){}}
-if(canSpeak){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}}
+if(hasTTS){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}}
 function sayNote(t){const n=document.getElementById('saynote');if(n)n.textContent=t}
-function say(t){ if(!canSpeak)return;
+/* recorded clips first: they play on every device. The device's own voice is only a fallback. */
+const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const player=new Audio();let playTok=0;
+function say(t){
+  const tok=++playTok;
+  try{ if(hasTTS)speechSynthesis.cancel() }catch(e){}
+  try{
+    player.pause();player.onerror=()=>{if(tok===playTok)sayTTS(t)};
+    player.src='audio/'+slug(t)+'.mp3';player.currentTime=0;
+    const pr=player.play();
+    if(pr&&pr.then)pr.then(()=>sayNote('')).catch(err=>{ if(tok!==playTok)return;
+      if(err&&err.name==='NotAllowedError')sayNote('לחצו על "להשמיע" כדי לשמוע.'); else if(err&&err.name!=='AbortError')sayTTS(t) });
+  }catch(e){sayTTS(t)}
+}
+function sayTTS(t){ if(!hasTTS)return;
   try{
     const go=()=>{ if(!voices.length)loadVoices();
       const v=voices.find(x=>/^en[-_]US/i.test(x.lang))||voices.find(x=>/^en[-_]GB/i.test(x.lang))||voices.find(x=>/^en/i.test(x.lang));
