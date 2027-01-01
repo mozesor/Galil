@@ -7,7 +7,7 @@
     "currentRoundNumber": 6,
     "currentRoundName": "מחזור 5"
   },
-  "fetchedAt": "2027-01-01T08:47:45.395Z",
+  "fetchedAt": "2027-01-01T17:00:08.401Z",
   "api": {
     "rounds": "https://vole.one.co.il/api/leagues/rounds?league_id=1276",
     "roundParamDetected": "round",
@@ -200,7 +200,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -234,16 +234,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": 3
       },
@@ -403,14 +403,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -434,16 +434,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": 0
       },
@@ -584,14 +584,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -684,16 +684,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": 0
       },
@@ -703,16 +703,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": 0
       }
@@ -731,7 +731,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -803,14 +803,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -953,14 +953,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -1034,16 +1034,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": 1
       },
@@ -1081,7 +1081,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -1103,16 +1103,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": 0
       }
@@ -1284,14 +1284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -1303,16 +1303,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": 12
       }
@@ -1603,14 +1603,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -1681,7 +1681,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -1703,14 +1703,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -1834,23 +1834,23 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": 2
       },
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -1953,16 +1953,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": 2
       }
@@ -2084,14 +2084,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -2103,14 +2103,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -2253,16 +2253,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": 0
       }
@@ -2303,16 +2303,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": 1
       }
@@ -2453,14 +2453,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -2531,7 +2531,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -2584,14 +2584,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -2603,25 +2603,25 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": 0
       }
     },
     {
       "id": "6acc33539878872a963a07bf",
-      "provider_id": -1,
+      "provider_id": 1158576,
       "date": "2027-01-01T10:30:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 5",
         "number": 5,
@@ -2634,18 +2634,18 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
-        "goals": -1
+        "goals": 0
       },
       "away": {
         "id": "68d612211b7b720e58adeed7",
@@ -2653,25 +2653,25 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
-        "goals": -1
+        "goals": 10
       }
     },
     {
       "id": "6acc33539878872a963a07bc",
-      "provider_id": -1,
+      "provider_id": 1158574,
       "date": "2027-01-01T11:30:00.000Z",
-      "is_finished": false,
+      "is_finished": true,
       "round": {
         "name": "מחזור 5",
         "number": 5,
@@ -2684,18 +2684,18 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
-        "goals": -1
+        "goals": 0
       },
       "away": {
         "id": "68d612211b7b720e58adef8b",
@@ -2703,18 +2703,18 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
-        "goals": -1
+        "goals": 2
       }
     },
     {
@@ -2753,16 +2753,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -2800,7 +2800,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -2834,14 +2834,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -2984,16 +2984,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -3084,16 +3084,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -3131,7 +3131,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -3153,14 +3153,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -3203,14 +3203,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -3250,7 +3250,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -3303,16 +3303,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -3353,14 +3353,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -3534,16 +3534,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -3634,14 +3634,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -3684,16 +3684,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -3731,7 +3731,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -3784,14 +3784,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -3903,14 +3903,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -3950,7 +3950,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -4003,16 +4003,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -4053,14 +4053,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -4153,16 +4153,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -4184,16 +4184,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -4284,14 +4284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -4334,16 +4334,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -4381,7 +4381,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -4434,14 +4434,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -4653,14 +4653,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -4700,7 +4700,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -4753,16 +4753,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -4803,14 +4803,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -4884,16 +4884,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -4934,14 +4934,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -4984,16 +4984,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -5031,7 +5031,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -5084,14 +5084,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -5384,14 +5384,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -5431,7 +5431,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -5503,16 +5503,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -5553,16 +5553,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -5634,16 +5634,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -5653,14 +5653,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -5700,7 +5700,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -5753,14 +5753,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -6034,14 +6034,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -6084,16 +6084,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -6103,16 +6103,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -6134,14 +6134,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -6284,14 +6284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -6353,16 +6353,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -6384,23 +6384,23 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -6834,16 +6834,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -6853,14 +6853,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -6900,7 +6900,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -6934,16 +6934,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -6953,14 +6953,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -6984,16 +6984,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -7034,14 +7034,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -7050,7 +7050,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -7103,14 +7103,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -7134,16 +7134,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -7484,16 +7484,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -7584,14 +7584,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -7603,14 +7603,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -7631,7 +7631,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -7653,16 +7653,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -7681,7 +7681,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -7734,16 +7734,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -7753,14 +7753,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -7784,14 +7784,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -7884,16 +7884,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -8153,16 +8153,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -8253,14 +8253,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -8303,16 +8303,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -8334,14 +8334,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -8350,7 +8350,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -8384,14 +8384,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -8431,7 +8431,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -8484,16 +8484,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -8534,14 +8534,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -8634,16 +8634,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -8803,16 +8803,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -8903,14 +8903,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -8953,16 +8953,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -9000,7 +9000,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -9053,14 +9053,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -9134,14 +9134,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -9181,7 +9181,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -9234,16 +9234,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -9284,14 +9284,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -9384,16 +9384,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       },
@@ -9453,16 +9453,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -9553,14 +9553,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -9603,16 +9603,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -9650,7 +9650,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -9703,14 +9703,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -9884,14 +9884,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -9931,7 +9931,7 @@
       "home": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -9984,16 +9984,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       },
@@ -10034,14 +10034,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -10153,16 +10153,16 @@
         "name": "מכבי נווה שאנן 2",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 2,
           "losses": 3,
           "goals": {
-            "for": 15,
+            "for": 17,
             "against": 19,
-            "difference": -4
+            "difference": -2
           },
-          "points": 5
+          "points": 8
         },
         "goals": -1
       }
@@ -10203,14 +10203,14 @@
         "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "goals": {
             "for": 4,
-            "against": 90,
-            "difference": -86
+            "against": 100,
+            "difference": -96
           },
           "points": 0
         },
@@ -10253,16 +10253,16 @@
         "name": "הפ' גליל עליון",
         "has_logo": true,
         "stats": {
-          "games": 6,
-          "wins": 0,
+          "games": 7,
+          "wins": 1,
           "draws": 1,
           "losses": 5,
           "goals": {
-            "for": 6,
+            "for": 16,
             "against": 29,
-            "difference": -23
+            "difference": -13
           },
-          "points": 1
+          "points": 4
         },
         "goals": -1
       }
@@ -10300,7 +10300,7 @@
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc3d",
         "provider_id": 4389,
-        "name": "מ.כ. הפועל רמת ישי ",
+        "name": "מ.כ. הפועל רמת ישי",
         "has_logo": true,
         "stats": {
           "games": 6,
@@ -10353,14 +10353,14 @@
         "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
         "has_logo": true,
         "stats": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "goals": {
             "for": 19,
-            "against": 13,
-            "difference": 6
+            "against": 15,
+            "difference": 4
           },
           "points": 12
         },
@@ -10511,7 +10511,7 @@
     {
       "rank": 4,
       "provider_id": 4389,
-      "name": "מ.כ. הפועל רמת ישי ",
+      "name": "מ.כ. הפועל רמת ישי",
       "games": 6,
       "wins": 5,
       "draws": 0,
@@ -10538,13 +10538,13 @@
       "rank": 6,
       "provider_id": 6331,
       "name": "מ.כ. מכבי נהריה \"צו פיוס\"",
-      "games": 5,
+      "games": 6,
       "wins": 4,
       "draws": 0,
-      "losses": 1,
+      "losses": 2,
       "gf": 19,
-      "ga": 13,
-      "gd": 6,
+      "ga": 15,
+      "gd": 4,
       "points": 12
     },
     {
@@ -10575,6 +10575,19 @@
     },
     {
       "rank": 9,
+      "provider_id": 7917,
+      "name": "מכבי נווה שאנן 2",
+      "games": 7,
+      "wins": 2,
+      "draws": 2,
+      "losses": 3,
+      "gf": 17,
+      "ga": 19,
+      "gd": -2,
+      "points": 8
+    },
+    {
+      "rank": 10,
       "provider_id": 8295,
       "name": "הפועל עכו 2 \"צו פיוס\"",
       "games": 7,
@@ -10585,19 +10598,6 @@
       "ga": 24,
       "gd": -8,
       "points": 6
-    },
-    {
-      "rank": 10,
-      "provider_id": 7917,
-      "name": "מכבי נווה שאנן 2",
-      "games": 6,
-      "wins": 1,
-      "draws": 2,
-      "losses": 3,
-      "gf": 15,
-      "ga": 19,
-      "gd": -4,
-      "points": 5
     },
     {
       "rank": 11,
@@ -10614,6 +10614,19 @@
     },
     {
       "rank": 12,
+      "provider_id": 2679,
+      "name": "הפ' גליל עליון",
+      "games": 7,
+      "wins": 1,
+      "draws": 1,
+      "losses": 5,
+      "gf": 16,
+      "ga": 29,
+      "gd": -13,
+      "points": 4
+    },
+    {
+      "rank": 13,
       "provider_id": 7299,
       "name": "מכבי עספיא 2",
       "games": 6,
@@ -10626,7 +10639,7 @@
       "points": 3
     },
     {
-      "rank": 13,
+      "rank": 14,
       "provider_id": 8368,
       "name": "הפועל קרית חיים \"צו פיוס\"",
       "games": 8,
@@ -10639,29 +10652,16 @@
       "points": 3
     },
     {
-      "rank": 14,
-      "provider_id": 2679,
-      "name": "הפ' גליל עליון",
-      "games": 6,
-      "wins": 0,
-      "draws": 1,
-      "losses": 5,
-      "gf": 6,
-      "ga": 29,
-      "gd": -23,
-      "points": 1
-    },
-    {
       "rank": 15,
       "provider_id": 3696,
       "name": "מ.ס. טירת כרמל גל קובי \"צו פיוס\"",
-      "games": 6,
+      "games": 7,
       "wins": 0,
       "draws": 0,
-      "losses": 6,
+      "losses": 7,
       "gf": 4,
-      "ga": 90,
-      "gd": -86,
+      "ga": 100,
+      "gd": -96,
       "points": 0
     }
   ]
