@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>משחק am is are</title>
+<meta name="claude:search" content="משחק תרגול באנגלית לילדים בעברית על הפועל to be: am, is, are וצורות השלילה am not, isn't, aren't. יש בו טבלת כללים קצרה ושבעה שלבים: מיון מילים לפי am is are, השלמת משפטים, משפטי שלילה, בחירה בין שתי תשובות, משפט לפי תמונה, בניית משפט ממילים ואתגר מסכם. בכל שלב אפשר לזכות בעד שלושה כוכבים, ואחרי כל תשובה מופיע התרגום לעברית.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Rubik:wght@400;500;700&display=swap">
+<style>
+/* Layout: one narrow playful column; a rule card, a map of seven stages, one game board. Each verb owns a colour. */
+:root{
+  --bg:#eaf6f4; --card:#ffffff; --ink:#1d2b3a; --muted:#5b6b7c; --line:#cfe3df; --accent:#0f8a7e; --soft:#dff1ee;
+  --good:#1f9d57; --good-bg:#dff5e8; --bad:#d13c32; --bad-bg:#fde5e2; --star:#f0a800;
+  --am:#2f6fde; --is:#1f9d57; --are:#b9379b; --on:#ffffff;
+  --display:"Fredoka","Rubik","Arial Rounded MT Bold",Arial,sans-serif;
+  --body:"Rubik","Fredoka","Arial Hebrew",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0f1c22; --card:#182a32; --ink:#eef6f5; --muted:#9db2b8; --line:#2b424b; --accent:#4fd1c2; --soft:#1d353d;
+  --good:#52d08a; --good-bg:#15382a; --bad:#ff8a80; --bad-bg:#43201d; --star:#ffc93c; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0f1c22; --card:#182a32; --ink:#eef6f5; --muted:#9db2b8; --line:#2b424b; --accent:#4fd1c2; --soft:#1d353d;
+  --good:#52d08a; --good-bg:#15382a; --bad:#ff8a80; --bad-bg:#43201d; --star:#ffc93c; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.5}
+.page{max-width:720px;margin:0 auto;padding-block:22px 56px;display:flex;flex-direction:column;gap:18px;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;line-height:1.15}
+h1{font-size:clamp(26px,6vw,38px)} h2{font-size:23px} h3{font-size:19px}
+h1 span{display:inline-flex;gap:6px;direction:ltr;vertical-align:middle}
+p{margin:0}.muted{color:var(--muted)}
+.en{direction:ltr;unicode-bidi:isolate;font-family:var(--display)}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+.chip{font-style:normal;display:inline-grid;place-items:center;padding:0 .45em;height:1.5em;border-radius:.35em;color:var(--on);font-family:var(--display);font-weight:700}
+.vam{background:var(--am)}.vis{background:var(--is)}.vare{background:var(--are)}
+#app,#learn{display:flex;flex-direction:column;gap:14px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:start;vertical-align:middle;padding:8px 10px;border-bottom:1px solid var(--line)}
+td .chip{font-size:20px}
+.hometop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.total{font-family:var(--display);font-weight:700;font-size:26px;font-variant-numeric:tabular-nums}
+.total b,.st b,.bigstars b{color:var(--star)}
+.stages{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.stage{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 8px 10px;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;text-align:center}
+.stage:hover{border-color:var(--accent)}
+.num{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:var(--on);font-family:var(--display);font-weight:700;font-size:20px}
+.sn{font-weight:700;line-height:1.25}
+.stage small{color:var(--muted);font-size:14px}
+.st{font-size:21px;letter-spacing:2px;color:var(--line)}
+
+.bar{display:flex;align-items:center;gap:12px}
+.back{background:none;border:0;padding:4px 0;color:var(--accent);font-weight:700;white-space:nowrap}
+.prog{flex:1;height:10px;border-radius:99px;background:var(--soft);overflow:hidden;direction:ltr}
+.prog i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .3s}
+.cnt{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.board{align-items:center;text-align:center}
+.kicker{color:var(--muted);font-weight:500}
+.pic{font-size:84px;line-height:1.1}
+.cap{color:var(--muted)}
+.sent{font-family:var(--display);font-weight:600;font-size:clamp(24px,6.4vw,34px);direction:ltr;unicode-bidi:isolate;line-height:1.35}
+.sent u{text-decoration:none;display:inline-block;min-width:78px;border-bottom:4px solid var(--accent);margin:0 4px}
+.sent b{font-weight:700}
+.word{font-family:var(--display);font-weight:700;font-size:clamp(34px,9vw,52px);direction:ltr}
+.opts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;direction:ltr}
+.opt{min-width:96px;border:0;border-radius:14px;padding:12px 18px;color:var(--on);font-family:var(--display);font-weight:700;font-size:26px;box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 30%,transparent)}
+.opt:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 30%,transparent)}
+.opt:disabled{cursor:default;opacity:.35;box-shadow:none}
+.opt.right:disabled{opacity:1;outline:4px solid var(--good);outline-offset:3px}
+.opt.wrong:disabled{opacity:1;outline:4px solid var(--bad);outline-offset:3px}
+.fb{border-radius:14px;padding:12px 16px;align-self:stretch;display:flex;flex-direction:column;gap:4px}
+.fb.ok{background:var(--good-bg)} .fb.no{background:var(--bad-bg)}
+.fb strong{font-size:20px}
+.fb.ok strong{color:var(--good)} .fb.no strong{color:var(--bad)}
+.fb .sent{font-size:24px}
+.go{background:var(--accent);color:var(--card);border:0;border-radius:14px;padding:11px 28px;font-weight:700;font-size:20px}
+.go.alt{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.say{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:4px 16px;font-weight:500}
+.slots{min-height:58px;align-self:stretch;border-bottom:4px solid var(--accent);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:ltr;padding-bottom:8px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:ltr}
+.tile{background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:8px 14px;font-family:var(--display);font-weight:600;font-size:24px}
+.tile.used{visibility:hidden}
+.tile.no{animation:shake .35s;border-color:var(--bad)}
+.slots .tile{background:var(--good-bg);border-color:var(--good);cursor:default}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.tile.no{animation:none}}
+.bigstars{font-size:56px;letter-spacing:6px;color:var(--line);line-height:1}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>משחק <span><i class="chip vam">am</i><i class="chip vis">is</i><i class="chip vare">are</i></span></h1>
+    <p class="muted">תרגול באנגלית: מתי אומרים am, מתי is ומתי are. שבעה שלבים, ובכל שלב אפשר לזכות בשלושה כוכבים.</p>
+  </header>
+  <section id="learn">
+    <div class="card"><h2>הכלל</h2>
+      <div class="scroll"><table>
+        <tr><td><i class="chip vam">am</i></td><td>רק אחרי <b class="en">I</b></td><td><span class="en">I am sick today.</span></td></tr>
+        <tr><td><i class="chip vis">is</i></td><td>אחד או אחת: <span class="en">he, she, it</span>, אדם אחד או דבר אחד</td><td><span class="en">The cake is on the table.</span></td></tr>
+        <tr><td><i class="chip vare">are</i></td><td><span class="en">you</span>, וגם רבים: <span class="en">we, they</span>, כמה אנשים או דברים</td><td><span class="en">The cows are on the farm.</span></td></tr>
+      </table></div>
+      <p><b>שימו לב:</b> <span class="en">Tom and I</span> זה שני אנשים, כלומר <span class="en">we</span>, ולכן אומרים <i class="chip vare">are</i> ולא am.</p>
+      <p><b>כשרוצים להגיד "לא":</b> <span class="en">am not</span> · <span class="en">isn't</span> · <span class="en">aren't</span></p>
+    </div>
+  </section>
+  <main id="app"></main>
+</div>
+
+<script>
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pickN=(a,n)=>shuffle(a).slice(0,n);
+const $=id=>document.getElementById(id),app=$('app'),learn=$('learn');
+const NEG={am:'am not',is:"isn't",are:"aren't"};
+const vOf=t=>t.startsWith('am')?'am':t.startsWith('is')?'is':'are';
+const WHY={am:'אחרי I תמיד בא am.',is:'מדובר באחד או באחת, ולכן is.',are:'מדובר ב-you או ברבים, ולכן are.'};
+
+/* ---------- the material ---------- */
+const SUBJ=[['I','am','אני'],['he','is','הוא'],['she','is','היא'],['it','is','זה / זאת'],['your brother','is','אח שלך'],['the cake','is','העוגה'],['Tamar','is','תמר'],['the computer','is','המחשב'],['my dog','is','הכלב שלי'],
+ ['you','are','אתה / את / אתם'],['we','are','אנחנו'],['they','are','הם / הן'],['Tom and I','are','תום ואני'],['the children','are','הילדים'],['my parents','are','ההורים שלי'],['the cows','are','הפרות'],['Emma and Lisa','are','אמה וליסה']];
+const SENT=[
+ ['I','am','a good student','אני תלמיד טוב','אני לא תלמיד טוב'],['I','am','sick today','אני חולה היום','אני לא חולה היום'],['I','am','from Israel','אני מישראל','אני לא מישראל'],['I','am','at the park','אני בפארק','אני לא בפארק'],
+ ['He','is','my brother','הוא אח שלי','הוא לא אח שלי'],['She','is','in the kitchen','היא במטבח','היא לא במטבח'],['It','is','on the table','זה על השולחן','זה לא על השולחן'],['Tamar','is','in the kitchen','תמר במטבח','תמר לא במטבח'],
+ ['The cake','is','on the table','העוגה על השולחן','העוגה לא על השולחן'],['Your brother','is','a nice boy','אח שלך ילד נחמד','אח שלך לא ילד נחמד'],['The computer','is','on the table','המחשב על השולחן','המחשב לא על השולחן'],['Leo','is','at the party','ליאו במסיבה','ליאו לא במסיבה'],['My dog','is','in the park','הכלב שלי בפארק','הכלב שלי לא בפארק'],
+ ['You','are','a good student','אתה תלמיד טוב','אתה לא תלמיד טוב'],['We','are','from Israel','אנחנו מישראל','אנחנו לא מישראל'],['They','are','at the party','הם במסיבה','הם לא במסיבה'],['Max and I','are','from Israel','מקס ואני מישראל','מקס ואני לא מישראל'],
+ ['Emma and Lisa','are','at the party','אמה וליסה במסיבה','אמה וליסה לא במסיבה'],['The children','are','in the park','הילדים בפארק','הילדים לא בפארק'],['My parents','are','at work','ההורים שלי בעבודה','ההורים שלי לא בעבודה'],['The cows','are','on the farm','הפרות בחווה','הפרות לא בחווה'],['Tom and I','are','good friends','תום ואני חברים טובים','תום ואני לא חברים טובים']];
+const PICS=[['👩‍🍳','בתמונה: אישה מבשלת במטבח','Tamar','is','in the kitchen',true,'תמר במטבח'],['⛵','בתמונה: ילד על סירת מפרש','Leo','is','on an airplane',false,'ליאו לא במטוס'],['🐄','בתמונה: פרות בחווה','The cows','are','on the farm',true,'הפרות בחווה'],
+ ['🏠','בתמונה: ההורים בבית, מבשלים','My parents','are','at work',false,'ההורים שלי לא בעבודה'],['🎬','בתמונה: ילד יושב בקולנוע','I','am','at the park',false,'אני לא בפארק'],['👨‍🏫','בתמונה: מורה מחייך ליד הלוח','I','am','a nice teacher',true,'אני מורה נחמד'],
+ ['🛏️','בתמונה: ילדה חולה במיטה','She','is','sick today',true,'היא חולה היום'],['🏫','בתמונה: ילדים יושבים בכיתה','The children','are','at the party',false,'הילדים לא במסיבה'],['🍰','בתמונה: עוגה על השולחן','The cake','is','on the table',true,'העוגה על השולחן'],['🏖️','בתמונה: אנחנו בחוף הים','We','are','at school',false,'אנחנו לא בבית הספר']];
+const ORDER=[['I am sick today','אני חולה היום'],['You are a good student','אתה תלמיד טוב'],['We are from Israel','אנחנו מישראל'],['She is in the kitchen','היא במטבח'],['They are at the party','הם במסיבה'],['The computer is on the table','המחשב על השולחן'],['I am not at the park','אני לא בפארק'],['The cows are on the farm','הפרות בחווה'],["Leo isn't on an airplane",'ליאו לא במטוס'],["My parents aren't at work",'ההורים שלי לא בעבודה']];
+
+/* ---------- question builders: {kick, word|sent, pic, cap, opts, ans, full, he, why} ---------- */
+const blank=(s,r)=>`${s} <u>&nbsp;</u> ${r}.`;
+const qSort=()=>SUBJ.map(([w,v,he])=>({kick:'am, is או are?',word:w,opts:['am','is','are'],ans:v,full:`${w} <b>${v}</b>`,he,why:w==='Tom and I'?'תום ואני זה שני אנשים (we), ולכן are.':WHY[v]}));
+const qFill=()=>SENT.map(([s,v,r,he])=>({kick:'השלימו את המשפט',sent:blank(s,r),opts:['am','is','are'],ans:v,full:`${s} <b>${v}</b> ${r}.`,he,why:/ and I$/.test(s)?'שני אנשים (we), ולכן are.':WHY[v]}));
+const qNeg=()=>SENT.map(([s,v,r,,he])=>({kick:'איך אומרים "לא"?',sent:blank(s,r),opts:['am not',"isn't","aren't"],ans:NEG[v],full:`${s} <b>${NEG[v]}</b> ${r}.`,he,why:v==='am'?'אחרי I אומרים am not.':v==='is'?"אחד או אחת, ולכן isn't.":"you או רבים, ולכן aren't."}));
+const qTwo=()=>SENT.map(([s,v,r,he,heN],i)=>{const neg=i%3===0,right=neg?NEG[v]:v,others=['am','is','are'].filter(x=>x!==v).map(x=>neg?NEG[x]:x);
+  return {kick:'מה התשובה הנכונה?',sent:blank(s,r),opts:shuffle([right,pickN(others,1)[0]]),ans:right,full:`${s} <b>${right}</b> ${r}.`,he:neg?heN:he,why:WHY[v]}});
+const qPic=()=>PICS.map(([pic,cap,s,v,r,yes,he])=>({kick:'הסתכלו על התמונה והשלימו',pic,cap,sent:blank(s,r),opts:[v,NEG[v]],ans:yes?v:NEG[v],full:`${s} <b>${yes?v:NEG[v]}</b> ${r}.`,he,why:yes?'התמונה מתאימה למשפט, ולכן משפט רגיל.':'התמונה לא מתאימה למשפט, ולכן משפט שלילה.'}));
+const STAGES=[
+ {id:'sort',name:'am, is או are?',sub:'מילה ← טור',make:()=>pickN(qSort(),12)},
+ {id:'fill',name:'משלימים משפט',sub:'am · is · are',make:()=>pickN(qFill(),10)},
+ {id:'neg',name:'אומרים "לא"',sub:"am not · isn't · aren't",make:()=>pickN(qNeg(),8)},
+ {id:'two',name:'מקיפים תשובה',sub:'אחת מתוך שתיים',make:()=>pickN(qTwo(),10)},
+ {id:'pic',name:'לפי התמונה',sub:'כן או לא?',make:()=>pickN(qPic(),8)},
+ {id:'order',name:'בונים משפט',sub:'מילה אחרי מילה',special:'order'},
+ {id:'final',name:'האתגר הגדול',sub:'הכול ביחד',make:()=>shuffle(pickN(qSort(),3).concat(pickN(qFill(),4),pickN(qNeg(),3),pickN(qTwo(),2),pickN(qPic(),3)))}
+];
+
+/* ---------- sound and saved stars ---------- */
+const canSpeak='speechSynthesis' in window;
+function say(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.82;speechSynthesis.speak(u)}catch(e){}}
+let ac;function beep(k){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  (k===1?[660,880]:k===2?[523,659,784,1047]:[190]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;
+    o.type=k?'sine':'triangle';o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.2);o.start(t);o.stop(t+.22)})}catch(e){}}
+let best={};try{best=JSON.parse(localStorage.getItem('amisare-stars')||'{}')||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('amisare-stars',JSON.stringify(best))}catch(e){}};
+const starStr=n=>`<b>${'★'.repeat(n)}</b>${'★'.repeat(3-n)}`;
+const plain=h=>h.replace(/<[^>]+>/g,'');
+
+/* ---------- screens ---------- */
+let S={view:'home'};
+const bar=(pct,right)=>`<div class="bar"><button type="button" class="back" data-home>→ לכל השלבים</button><span class="prog"><i style="width:${pct}%"></i></span><span class="cnt">${right}</span></div>`;
+function home(){S={view:'home'};learn.hidden=false;try{speechSynthesis.cancel()}catch(e){}
+  const tot=STAGES.reduce((a,s)=>a+(best[s.id]||0),0);
+  app.innerHTML=`<div class="hometop"><p class="total"><b>★</b> ${tot} / ${STAGES.length*3}</p></div>
+  <div class="stages">${STAGES.map((s,i)=>`<button type="button" class="stage" data-stage="${i}"><span class="num v${['am','is','are'][i%3]}">${i+1}</span><span class="sn">${s.name}</span><small><span class="en">${s.sub}</span></small><span class="st">${starStr(best[s.id]||0)}</span></button>`).join('')}</div>`}
+function start(i){learn.hidden=true;window.scrollTo({top:0});const st=STAGES[i];
+  if(st.special==='order'){S={view:'order',i,list:pickN(ORDER,6),n:0,miss:0};return newSentence()}
+  S={view:'quiz',i,qs:st.make(),n:0,ok:0,pick:null};draw()}
+function newSentence(){const words=S.list[S.n][0].split(' ');S.words=words;S.tiles=shuffle(words.map((w,k)=>({w,k,used:false})));S.built=[];S.bad=null;S.missed=false;draw()}
+function finish(stars,line){const st=STAGES[S.i];best[st.id]=Math.max(best[st.id]||0,stars);save();beep(2);const i=S.i;S={view:'end',i};
+  app.innerHTML=`<div class="card board"><div class="pic">🏆</div><h2>${stars===3?'מושלם!':stars===2?'כל הכבוד!':'יפה! עוד סיבוב ויהיו יותר כוכבים'}</h2><p class="bigstars">${starStr(stars)}</p><p class="muted">${line}</p>
+  <div class="row">${i<STAGES.length-1?'<button type="button" class="go" data-nextstage>השלב הבא</button>':''}<button type="button" class="go alt" data-again>שוב</button><button type="button" class="go alt" data-home>לכל השלבים</button></div></div>`}
+function draw(){
+  if(S.view==='quiz'){const q=S.qs[S.n],done=S.pick!==null,ok=done&&S.pick===q.ans;
+    app.innerHTML=bar(S.n/S.qs.length*100,`${S.n+1} / ${S.qs.length}`)+`<div class="card board"><p class="kicker">${q.kick}</p>
+    ${q.pic?`<div class="pic">${q.pic}</div><p class="cap">${q.cap}</p>`:''}
+    ${q.word?`<p class="word">${q.word}</p>`:`<p class="sent">${q.sent}</p>`}
+    <div class="opts">${q.opts.map(o=>`<button type="button" class="opt v${vOf(o)}${done&&o===q.ans?' right':''}${done&&o===S.pick&&!ok?' wrong':''}" data-opt="${o}"${done?' disabled':''}>${o}</button>`).join('')}</div>
+    ${done?`<div class="fb ${ok?'ok':'no'}" aria-live="polite"><strong>${ok?'נכון!':'לא מדויק.'}</strong><p class="sent">${q.full}</p><p>${q.he}</p><p class="muted">${q.why}</p></div>
+      <div class="row">${canSpeak?`<button type="button" class="say" data-say="${plain(q.full)}">🔊 להשמיע</button>`:''}<button type="button" class="go" data-next>${S.n===S.qs.length-1?'סיום':'הבא'}</button></div>`:''}</div>`;
+  }else if(S.view==='order'){const [full,he]=S.list[S.n],all=S.built.length===S.words.length;
+    app.innerHTML=bar(S.n/S.list.length*100,`${S.n+1} / ${S.list.length}`)+`<div class="card board"><p class="kicker">בנו את המשפט באנגלית</p><h2>${he}</h2>
+    <div class="slots">${S.built.map(w=>`<span class="tile">${w}</span>`).join('')}</div>
+    ${all?`<div class="fb ok" aria-live="polite"><strong>נכון!</strong><p class="sent">${full}.</p></div><div class="row">${canSpeak?`<button type="button" class="say" data-say="${full}">🔊 להשמיע</button>`:''}<button type="button" class="go" data-nextsent>${S.n===S.list.length-1?'סיום':'הבא'}</button></div>`
+      :`<div class="tiles">${S.tiles.map((t,j)=>`<button type="button" class="tile${t.used?' used':''}${S.bad===j?' no':''}" data-tile="${j}"${t.used?' disabled':''}>${t.w}</button>`).join('')}</div><p class="muted" aria-live="polite">${S.bad!==null?'זו עוד לא המילה הבאה. נסו מילה אחרת.':'לחצו על המילים לפי הסדר.'}</p>`}</div>`;
+  }
+}
+app.addEventListener('click',e=>{const T=s=>e.target.closest(s);let el;
+  if(T('[data-home]'))return home();
+  if(el=T('[data-stage]'))return start(+el.dataset.stage);
+  if(T('[data-again]'))return start(S.i);
+  if(T('[data-nextstage]'))return start(S.i+1);
+  if(el=T('[data-say]'))return say(el.dataset.say);
+  if(el=T('[data-opt]')){if(S.view!=='quiz'||S.pick!==null)return;const q=S.qs[S.n];S.pick=el.dataset.opt;if(S.pick===q.ans){S.ok++;beep(1)}else beep(0);draw();return say(plain(q.full))}
+  if(T('[data-next]')){if(S.n<S.qs.length-1){S.n++;S.pick=null;return draw()}const r=S.ok/S.qs.length;return finish(r>=.9?3:r>=.6?2:1,`${S.ok} תשובות נכונות מתוך ${S.qs.length}`)}
+  if(el=T('[data-tile]')){if(S.view!=='order')return;const j=+el.dataset.tile,t=S.tiles[j];if(t.used)return;
+    if(t.w===S.words[S.built.length]){t.used=true;S.built.push(t.w);S.bad=null;beep(1);draw();if(S.built.length===S.words.length)say(S.list[S.n][0])}
+    else{S.bad=j;if(!S.missed){S.missed=true;S.miss++}beep(0);draw()}return}
+  if(T('[data-nextsent]')){if(S.n<S.list.length-1){S.n++;return newSentence()}const good=S.list.length-S.miss;return finish(S.miss<=0?3:S.miss<=2?2:1,`${good} משפטים בלי טעות מתוך ${S.list.length}`)}
+});
+home();
+</script>
+</body>
+</html>
