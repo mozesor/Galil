@@ -158,7 +158,23 @@ const starStr=n=>`<b>${'★'.repeat(n)}</b>${'★'.repeat(3-n)}`;
 
 /* sound */
 const canSpeak='speechSynthesis' in window;
-function say(t){ if(!canSpeak)return; try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.8;speechSynthesis.speak(u)}catch(e){} }
+let voices=[],lastU=null;
+function loadVoices(){try{voices=speechSynthesis.getVoices()||[]}catch(e){}}
+if(canSpeak){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}}
+function sayNote(t){const n=document.getElementById('saynote');if(n)n.textContent=t}
+function say(t){ if(!canSpeak)return;
+  try{
+    const go=()=>{ if(!voices.length)loadVoices();
+      const v=voices.find(x=>/^en[-_]US/i.test(x.lang))||voices.find(x=>/^en[-_]GB/i.test(x.lang))||voices.find(x=>/^en/i.test(x.lang));
+      const u=new SpeechSynthesisUtterance(t);if(v){u.voice=v;u.lang=v.lang}else u.lang='en-US';u.rate=.8;lastU=u;
+      let started=false;u.onstart=()=>{started=true;sayNote('')};
+      u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled')sayNote('ההשמעה לא הצליחה במכשיר הזה.')};
+      try{speechSynthesis.resume()}catch(e){}
+      speechSynthesis.speak(u);
+      setTimeout(()=>{if(lastU===u&&!started&&!speechSynthesis.speaking)sayNote('לא נשמע קול? בדקו שהמכשיר לא על שקט. אם עדיין אין קול, לא מותקן במכשיר הזה קול באנגלית.')},2000)};
+    /* some browsers drop an utterance that is queued right after cancel(), so wait a moment */
+    if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();setTimeout(go,150)}else go();
+  }catch(e){} }
 let ac;
 function beep(k){ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
   (k===1?[660,880]:k===2?[523,659,784,1047]:[190]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;
